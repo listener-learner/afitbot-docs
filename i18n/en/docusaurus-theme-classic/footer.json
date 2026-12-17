@@ -1,0 +1,50 @@
+{
+  "link.title.产品": {
+    "message": "Products",
+    "description": "The title of the footer links column with title=产品 in the footer"
+  },
+  "link.title.支持": {
+    "message": "Support",
+    "description": "The title of the footer links column with title=支持 in the footer"
+  },
+  "link.title.政策": {
+    "message": "Policies",
+    "description": "The title of the footer links column with title=政策 in the footer"
+  },
+  "link.item.label.智能史密斯 Smith": {
+    "message": "AFitBot Smith",
+    "description": "The label of footer link with label=智能史密斯 Smith linking to /docs/products/smith"
+  },
+  "link.item.label.智能伴侣 Mate": {
+    "message": "AFitBot Mate",
+    "description": "The label of footer link with label=智能伴侣 Mate linking to /docs/products/mate"
+  },
+  "link.item.label.健身应用 Vision": {
+    "message": "AFitBot Vision",
+    "description": "The label of footer link with label=健身应用 Vision linking to /docs/products/vision"
+  },
+  "link.item.label.支持与下载": {
+    "message": "Support & Downloads",
+    "description": "The label of footer link with label=支持与下载 linking to /docs/support"
+  },
+  "link.item.label.关于沸宝": {
+    "message": "About Feibao",
+    "description": "The label of footer link with label=关于沸宝 linking to /docs/company/about"
+  },
+  "link.item.label.隐私政策": {
+    "message": "Privacy Policy",
+    "description": "The label of footer link with label=隐私政策 linking to /docs/legal/privacy"
+  },
+  "link.item.label.服务条款": {
+    "message": "Terms of Service",
+    "description": "The label of footer link with label=服务条款 linking to /docs/legal/terms"
+  },
+  "link.item.label.账号删除": {
+    "message": "Account Deletion",
+    "description": "The label of footer link with label=账号删除 linking to /docs/legal/account-deletion"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 Shenzhen Feibao Technology Co., Ltd. All rights reserved.",
+    "description": "The footer copyright"
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 40" width="135" height="40" role="img" aria-label="Download on the App Store">
+  <rect x="0.5" y="0.5" width="134" height="39" rx="6.5" fill="#000" stroke="#a6a6a6" stroke-width="1"/>
+  <g transform="translate(6.4,4.2) scale(1.32)">
+    <path fill="#fff" d="M17.05 12.5c0-2.06 1.68-3.04 1.76-3.09a3.8 3.8 0 0 0-3-1.6c-1.27-.13-2.48.75-3.13.75-.64 0-1.64-.73-2.7-.71a3.97 3.97 0 0 0-3.34 2.04c-1.42 2.46-.36 6.1 1.02 8.1.68 1.01 1.49 2.14 2.56 2.1 1.03-.04 1.42-.66 2.66-.66 1.24 0 1.6.66 2.69.64 1.11-.02 1.82-1.01 2.5-2.03a8.8 8.8 0 0 0 1.13-2.35 3.7 3.7 0 0 1-2.15-3.4ZM14.67 5.9c.57-.69.95-1.64.85-2.6-.82.03-1.8.54-2.39 1.22-.53.6-.99 1.56-.86 2.48.91.07 1.84-.46 2.4-1.1Z"/>
+  </g>
+  <text x="40" y="14.8" fill="#fff" font-family="-apple-system,'SF Pro Display','Segoe UI',Roboto,Arial,sans-serif" font-size="8" letter-spacing="0.2">Download on the</text>
+  <text x="40" y="30.5" fill="#fff" font-family="-apple-system,'SF Pro Display','Segoe UI',Roboto,Arial,sans-serif" font-size="19" font-weight="600">App Store</text>
+</svg>

@@ -22,7 +22,7 @@ export default function Home() {
   const en = useDocusaurusContext().i18n.currentLocale === 'en';
   const t = (zh, english) => en ? english : zh;
   const action = useBaseUrl('/search');
-  return <Layout title={t('文档中心','Documentation')} description={t('查看 Smith、Mate 和 Vision 的产品说明、技术规格与常见问题。','Explore Smith, Mate and Vision documentation, specifications and troubleshooting.')}>
+  return <Layout title={t('文档中心','Documentation')} description={t('查看 Smith 和 Vision 的产品说明、技术规格与常见问题。','Explore Smith and Vision documentation, specifications and troubleshooting.')}>
     <main className="af-home">
       <header className="af-hero">
         <div className="af-kicker"><svg width="39" height="18" viewBox="0 0 39 18" fill="currentColor" aria-hidden="true">{[2,4,6,4,2].map((n,i)=><rect key={i} x={6*i} y={9-1.5*n} width="3" height={3*n} rx="1.5"/>)}<circle cx="33" cy="9" r="3"/></svg>AFitBot</div>
@@ -37,7 +37,6 @@ export default function Home() {
       <section><h2>{t('按产品浏览','Browse by product')}</h2>
         <div className="af-grid">
           <Product name="Smith" image="smith-hero-v2.webp">{t('智能史密斯 · 阻力模式与设备规格','Strength station · Resistance modes and specs')}</Product>
-          <Product name="Mate" image="mate-home-hero-v2.jpg">{t('智能健身伴侣 · 家庭训练与课程','Training companion · Family workouts and classes')}</Product>
           <Product name="Vision" image="vision-hero-app-v1.jpg">{t('健身应用 · 训练计划与动作识别','Fitness app · Plans and motion tracking')}</Product>
         </div>
       </section>

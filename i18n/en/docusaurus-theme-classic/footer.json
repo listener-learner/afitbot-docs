@@ -15,10 +15,6 @@
     "message": "AFitBot Smith",
     "description": "The label of footer link with label=智能史密斯 Smith linking to /docs/products/smith"
   },
-  "link.item.label.智能伴侣 Mate": {
-    "message": "AFitBot Mate",
-    "description": "The label of footer link with label=智能伴侣 Mate linking to /docs/products/mate"
-  },
   "link.item.label.健身应用 Vision": {
     "message": "AFitBot Vision",
     "description": "The label of footer link with label=健身应用 Vision linking to /docs/products/vision"

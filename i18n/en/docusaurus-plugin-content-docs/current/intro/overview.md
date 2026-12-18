@@ -14,19 +14,13 @@ AFitBot Smith
 
 Smith and cable training in one machine, with motor resistance and voice adjustment.
 
-AFitBot Mate
-
-### Your Home Workout. Now with an AI Coach.
-
-From shared family workouts to focused strength training, AFitBot brings equipment, classes and personal AI guidance together.
-
 AFitBot Vision
 
 ### Every Effort. Direction and Feedback.
 
 ### AFitBot: Your AI Fitness Companion
 
-AFitBot is the fitness application developed and operated by Shenzhen Feibao Technology Co., Ltd. It provides guided workouts, personalized training plans, workout records, AI fitness coaching and exercise movement analysis, alongside the AFitBot Vision, Mate and Smith product range.
+AFitBot is the fitness application developed and operated by Shenzhen Feibao Technology Co., Ltd. It provides guided workouts, personalized training plans, workout records, AI fitness coaching and exercise movement analysis, alongside the AFitBot Vision and Smith product range.
 
 AI coaching supports fitness questions, workout planning and feedback on exercise movements. When you choose Google Sign-In in the app, AFitBot requests your Google account identifier, email address and basic profile to authenticate your account and manage your account information.
 
@@ -53,18 +47,6 @@ Fits into your home
 Precision step
 
 Resistance dialed to the gram
-
-AFitBot Mate · Everywhere
-
-#### Train Effortless, Everything in Place
-
-Your profile, guidance and data travel with you — nothing to manage, nothing to tap.
-
-Body data, goals and history sync automatically across Smith, Mate and Vision — switch a device and your progress and preferences pick up right where they left off, no re-setup, nothing lost.
-
-The Companion coach moves with your state — it tells you what to train today, prompts tempo and load mid-set, and always has the next step ready.
-
-Recognition and processing run on-device, so your data never leaves the machine; migrate in one tap and your history stays with you, not locked to one box.
 
 AFitBot Smith · While You Train
 

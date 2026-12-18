@@ -22,7 +22,7 @@ We started AFitBot on a simple premise: if the equipment can see you, hear you a
 
 #### What We Build
 
-Three products, one intelligence layer. AFitBot Smith is a compact smart strength machine with digital motor resistance and vision-based correction. AFitBot Mate brings guided training to different spaces at home. AFitBot Vision brings together profiles, classes and AI training guidance. It comes preinstalled on Mate and Smith and is also available to download for compatible Android devices.
+Two products, one intelligence layer. AFitBot Smith is a compact smart strength machine with digital motor resistance and vision-based correction. AFitBot Vision brings together profiles, classes and AI training guidance. It comes preinstalled on Smith and is also available to download for compatible Android devices.
 
 They share one account and one data layer. Volume, range of motion, power and movement quality flow between them, so switching context never means starting over.
 

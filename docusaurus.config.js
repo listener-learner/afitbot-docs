@@ -85,7 +85,7 @@ const config = {
         logo: {alt: 'AFitBot Logo', src: 'img/afitbot/logo/wordmark-color.png', srcDark: 'img/afitbot/logo/wordmark-white.png'},
         items: [
           {to: '/docs/intro/overview', label: '概览', position: 'left'},
-          {type: 'dropdown', label: '产品文档', position: 'left', items: ['Smith','Mate','Vision'].map(label => ({label, to: `/docs/products/${label.toLowerCase()}`}))},
+          {type: 'dropdown', label: '产品文档', position: 'left', items: ['Smith','Vision'].map(label => ({label, to: `/docs/products/${label.toLowerCase()}`}))},
           {to: '/docs/support', label: '支持与下载', position: 'left'},
           {to: '/downloads', label: '下载中心', position: 'left'},
           {type: 'search', position: 'right'},
@@ -99,7 +99,6 @@ const config = {
             title: '产品',
             items: [
               {label: '智能史密斯 Smith', to: '/docs/products/smith'},
-              {label: '智能伴侣 Mate', to: '/docs/products/mate'},
               {label: '健身应用 Vision', to: '/docs/products/vision'},
             ],
           },

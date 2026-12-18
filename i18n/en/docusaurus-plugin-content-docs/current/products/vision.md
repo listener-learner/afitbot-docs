@@ -10,7 +10,7 @@ sidebar_label: AFitBot Vision
 
 ## Purpose in Your Training. Insight in Every Session.
 
-Vision brings classes, personalised planning, AI form recognition and training reports into one experience—connecting the way you prepare with the way you reflect on your performance. Available to download for compatible Android devices, and preinstalled on AFitBot Mate and Smith.
+Vision brings classes, personalised planning, AI form recognition and training reports into one experience—connecting the way you prepare with the way you reflect on your performance. Available to download for compatible Android devices, and preinstalled on AFitBot Smith.
 
 Perspective on Your Performance
 
@@ -38,7 +38,7 @@ Intelligence in Motion
 
 ### Movement, Understood. Technique, in Focus.
 
-From bodyweight sessions with Mate to strength training with Smith, AI form recognition highlights the details of your movement and areas that may need attention.
+For strength training with Smith, AI form recognition highlights the details of your movement and areas that may need attention.
 
 Product Details
 

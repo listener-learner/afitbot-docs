@@ -3,6 +3,7 @@ id: mate
 title: AFitBot Mate 智能健身伴侣
 sidebar_position: 2
 sidebar_label: AFitBot Mate 智能健身伴侣
+draft: true
 ---
 
 ![AFitBot Mate 智能健身伴侣](/img/afitbot/mate/hero.webp)

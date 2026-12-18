@@ -15,7 +15,6 @@ const sidebars = {
       link: {type: 'doc', id: 'products/smith'},
       items: [
         'products/smith',
-        'products/mate',
         'products/vision',
       ],
     },

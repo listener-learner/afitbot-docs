@@ -4,8 +4,8 @@ const {NodeCompiler}=require('@myriaddreamin/typst-ts-node-compiler');
 const {load}=require('cheerio'),sharp=require('sharp'),qr=require('qrcode');
 const {decompress}=require('wawoff2');
 const build=path.resolve('build'),out=path.join(build,'manuals');
-const names=['Vision','Smith','Mate'];
-const headings={Smith:[0,2,5,3],Vision:[2,4,3,0],Mate:[0,1,2]};
+const names=['Vision','Smith'];
+const headings={Smith:[0,2,5,3],Vision:[2,4,3,0]};
 const read=p=>fs.readFileSync(p);
 const clean=s=>s.replace(/\u200b/g,'').trim();
 function doc(file){
@@ -28,7 +28,7 @@ async function guide(name,lang,fontBlobs){
   };
   const product=doc(path.join(base,'products',name.toLowerCase()+'.html'));
   const support=doc(path.join(base,'support.html'));
-  const ids=en?['afitbot-vision','afitbot-smith','afitbot-mate','general']:['智能健身应用','智能史密斯','智能健身伴侣','通用咨询'];
+  const ids=en?['afitbot-vision','afitbot-smith','general']:['智能健身应用','智能史密斯','通用咨询'];
   const pos=ids.map(id=>support.findIndex(el=>el.attr('id')===id));
   if(pos.some((x,i)=>x<0||(i&&x<=pos[i-1])))throw Error('Check support headings');
   const idx=names.indexOf(name);
@@ -38,7 +38,7 @@ async function guide(name,lang,fontBlobs){
     if(tag==='header')continue;
     if(/^h[23]$/.test(tag)){
       if(/^(与同类方案|了解适合|How AFitBot Smith Compares|Explore the Possibilities)/i.test(body))break;
-      skip=/^(核心亮点|Get Highlights|Mate Highlights)$/.test(body);
+      skip=/^(核心亮点|Get Highlights)$/.test(body);
       if(skip)continue;
       const spec=/^(硬件规格|Hardware Specification)/.test(body);
       if(tag==='h2')add('chapter',en?'Product overview':'产品概览');

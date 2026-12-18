@@ -2,6 +2,7 @@
 id: mate
 title: AFitBot Mate
 sidebar_label: AFitBot Mate
+draft: true
 ---
 
 ![AFitBot Mate](/img/afitbot/mate/hero.webp)

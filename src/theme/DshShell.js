@@ -28,9 +28,8 @@ const IcoMenu = () => <Icon><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1=
 /* 文案以 [中文, English] 成对存放，按 locale 取用 */
 const productNav = [
   {label: ['概览', 'Overview'], to: '/', icon: <IcoGrid/>},
-  {label: ['产品文档', 'Product docs'], to: '/docs/products/smith', icon: <IcoBook/>, count: '3'},
+  {label: ['产品文档', 'Product docs'], to: '/docs/products/smith', icon: <IcoBook/>, count: '2'},
   {label: ['智能史密斯', 'AFitBot Smith'], to: '/docs/products/smith', icon: <IcoBolt/>},
-  {label: ['智能伴侣', 'AFitBot Mate'], to: '/docs/products/mate', icon: <IcoUsers/>},
   {label: ['健身应用', 'AFitBot Vision'], to: '/docs/products/vision', icon: <IcoTerminal/>},
 ];
 const resourceNav = [
@@ -44,7 +43,6 @@ const resourceNav = [
 const shortcuts = [
   {label: ['概览', 'Overview'], to: '/docs/intro/overview'},
   {label: ['Smith', 'Smith'], to: '/docs/products/smith'},
-  {label: ['Mate', 'Mate'], to: '/docs/products/mate'},
   {label: ['Vision', 'Vision'], to: '/docs/products/vision'},
   {label: ['FAQ', 'FAQ'], to: '/docs/support'},
 ];
@@ -53,7 +51,6 @@ const shortcuts = [
 const DOC_TITLES = {
   '/docs/intro/overview': ['认识 AFitBot', 'Overview'],
   '/docs/products/smith': ['AFitBot Smith 智能史密斯', 'AFitBot Smith'],
-  '/docs/products/mate': ['AFitBot Mate 智能健身伴侣', 'AFitBot Mate'],
   '/docs/products/vision': ['AFitBot Vision 智能健身应用', 'AFitBot Vision'],
   '/docs/company/about': ['关于沸宝', 'About Feibao'],
   '/docs/support': ['支持与下载', 'Support & Downloads'],

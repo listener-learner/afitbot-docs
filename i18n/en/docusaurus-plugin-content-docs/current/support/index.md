@@ -10,11 +10,11 @@ Support Centre
 
 <Safety level="note">Product information covers features and specifications only. Read the installation and safety instructions for your model before setting up or using it.</Safety>
 
-Product support for AFitBot Vision, Smith and Mate. Download the app, browse common issues by product, or reach our support team directly.
+Product support for AFitBot Vision and Smith. Download the app, browse common issues by product, or reach our support team directly.
 
 ### AFitBot App
 
-For iOS and Android. AFitBot Vision comes preinstalled on Mate and Smith — no separate installation required.
+For iOS and Android. AFitBot Vision comes preinstalled on Smith — no separate installation required.
 
 ### Common Issues
 
@@ -45,16 +45,6 @@ Keep the device powered and connected, then retry. Updates are signed and roll b
 #### Can I roll back to an older version?
 
 Firmware can — contact support with your model and serial number and we will provide the correct signed image for a manual reflash. App downgrades are not supported, because training data written by a newer version may not open in an older one.
-
-#### AFitBot Mate
-
-#### What should I watch for during first setup?
-
-Mount the companion somewhere with a clear, open view and a stable surface, join Wi-Fi 6, and complete the first calibration. Calibration quality directly shapes the class and recognition experience that follows.
-
-#### How do classes and my profile sync to the phone?
-
-Sign in to AFitBot Vision with the same account — training records from the companion flow into the shared data layer automatically. You can also cast a class to the companion screen and the progress writes back in real time.
 
 #### General
 

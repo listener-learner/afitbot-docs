@@ -1,30 +1,85 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+@import './brand.css';
+@import './reader.css';
+@font-face{font-family:Inter;src:url('/fonts/inter-variable.woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Outfit;src:url('/fonts/outfit-bold.woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Noto Sans SC';src:url('/fonts/noto-sans-sc.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Noto Sans SC';src:url('/fonts/noto-sans-sc-700.woff2');font-weight:700;font-display:swap}
 
-/* You can override the default Infima variables here. */
-:root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+/* AFitBot 1.0 semantic roles mapped to the native docs theme. */
+html:root, html[data-theme] {
+  --ifm-font-family-base:Inter,'Noto Sans SC','Microsoft YaHei',sans-serif;
+  --ifm-heading-font-family:Outfit,'Noto Sans SC','Microsoft YaHei',sans-serif;
+  --ifm-font-color-base:var(--af-text); --ifm-heading-color:var(--af-text);
+  --ifm-background-color:var(--af-canvas); --ifm-background-surface-color:var(--af-card);
+  --ifm-navbar-background-color:var(--af-canvas); --ifm-navbar-shadow:none;
+  --ifm-navbar-height:68px; --ifm-navbar-padding-horizontal:clamp(16px,3vw,56px);
+  --ifm-navbar-search-input-background-color:var(--af-surface);
+  --ifm-color-primary:var(--af-link); --ifm-link-color:var(--af-link);
+  --ifm-color-emphasis-300:var(--af-divider); --ifm-toc-border-color:var(--af-divider);
+  --ifm-menu-color:var(--af-body); --ifm-toc-link-color:var(--af-body);
+  --ifm-menu-color-background-active:var(--af-color-lilac);
+  --ifm-table-border-color:var(--af-divider); --ifm-table-stripe-background:var(--af-surface);
+  --ifm-line-height-base:1.6; --ifm-heading-line-height:1.3;
+  --doc-sidebar-width:270px;
 }
+html[data-theme='dark']{--ifm-menu-color-background-active:var(--af-color-graphite)}
+html:lang(zh){--ifm-line-height-base:1.75}
+body{background:var(--af-canvas)}
+:focus-visible{outline:3px solid var(--af-focus);outline-offset:3px}
+.navbar{border-bottom:1px solid var(--af-divider);font-size:14px}
+.navbar__logo{height:auto;width:116px;margin-right:16px}
+.navbar__logo img{width:100%;height:auto;vertical-align:middle}
+.navbar__title{border-left:1px solid var(--af-divider);padding-left:16px;font-weight:600}
+.navbar__search-input{border:1px solid var(--af-divider);border-radius:8px}
+.menu,.table-of-contents{font-size:14px}
+.menu__link{line-height:1.55;padding:9px 12px;border-radius:7px}
+.menu__link--active{font-weight:600}
+.theme-doc-sidebar-container{background:var(--af-surface)}
+.theme-doc-markdown{font-size:18px;max-width:780px;margin:auto;overflow-wrap:anywhere}
+.theme-doc-markdown h1{font-size:clamp(30px,3.4vw,44px);letter-spacing:-.03em}
+.theme-doc-markdown h2{font-size:1.55em;border-top:1px solid var(--af-divider);padding-top:1.1em}
+.theme-doc-markdown h3{font-size:1.25em}
+.theme-doc-markdown h4{font-size:1.05em}
+.theme-doc-markdown a:not(.hash-link),.af-links a{text-decoration:underline;text-underline-offset:4px}
+.theme-doc-markdown img{display:block;margin:auto;border-radius:12px;max-height:480px;object-fit:contain}
+.theme-doc-markdown p:has(>em:only-child){text-align:center;color:var(--af-body);font-size:14px}
+.theme-doc-markdown table{font-size:16px;font-variant-numeric:tabular-nums;overflow-x:auto}
+.theme-doc-markdown th{background:var(--af-surface);text-align:left}
+.footer.footer--dark{background:var(--af-color-coal);--ifm-footer-link-color:var(--af-color-pale);--ifm-footer-link-hover-color:var(--af-color-linkDark);font-size:14px}
+@media(min-width:997px){.theme-doc-markdown{padding:12px clamp(8px,2vw,36px) 36px}.theme-doc-sidebar-menu{padding:16px 6px}}
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+/* Support landing page */
+.af-home{padding-bottom:72px}
+.af-hero{text-align:center;background:linear-gradient(175deg,var(--ifm-menu-color-background-active),var(--af-surface));padding:54px 18px 44px;border-bottom:1px solid var(--af-divider)}
+.af-kicker,.af-search,.af-links{display:flex;align-items:center;justify-content:center}
+.af-kicker{color:var(--af-link);font:700 18px Outfit,sans-serif;gap:6px}
+.af-hero h1{font-size:clamp(30px,4.5vw,44px);letter-spacing:-.03em;margin:12px auto 26px}
+.af-hero:lang(en) h1{font-size:clamp(34px,5vw,52px);line-height:1.12}
+.af-search{max-width:680px;margin:auto;gap:12px;background:var(--af-card);border:1px solid var(--af-controlBorder);border-radius:14px;padding:7px 7px 7px 18px;color:var(--af-body)}
+.af-search:focus-within{outline:3px solid var(--af-focus);outline-offset:3px}
+.af-search input{min-width:0;flex:1;border:0;outline:none;background:none;color:var(--af-text);font:inherit}
+.af-search input::placeholder{color:var(--af-body)}
+.af-search button{background:var(--af-action);color:var(--af-onAction);border:1px solid var(--af-controlBorder);font:inherit;font-weight:600;cursor:pointer;border-radius:9px;min-height:44px;padding:0 24px}
+.af-search button:hover{background:var(--af-actionHover)}
+.af-search button:active{background:var(--af-actionPressed)}
+.af-links{margin-top:20px;gap:10px 24px;flex-wrap:wrap;font-size:14px}
+.af-home section{width:min(1080px,92%);margin:44px auto 0}
+.af-home h2{font-size:24px;margin-bottom:20px}
+.af-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.af-product{border-radius:16px;overflow:hidden;background:var(--af-card);border:1px solid var(--af-divider);color:var(--af-body);font-size:15px}
+.af-product img{display:block;width:100%;aspect-ratio:2;object-fit:cover}
+.af-product div{padding:20px}
+.af-product h3,.af-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.af-product h3{font-size:26px;margin:0 0 6px}
+.af-product span,.af-row span{color:var(--af-link);font:500 22px Inter,sans-serif}
+.af-row{color:var(--af-text);padding:16px 2px;border-bottom:1px solid var(--af-divider)}
+.af-product:hover,.af-row:hover,.af-product:hover h3{color:var(--af-link);border-color:var(--af-link);text-decoration:none}
+@media(max-width:760px){
+  .af-grid{grid-template-columns:1fr;gap:12px}.af-product{display:flex;align-items:center}
+  .af-product img{width:32%;aspect-ratio:auto;align-self:stretch;min-height:108px;object-fit:cover}
+  .af-product div{flex:1;padding:14px;font-size:14px}.af-product h3,.af-home h2{font-size:20px}
+  .af-hero{padding:36px 16px 32px}.af-search{gap:8px;padding-left:12px}.af-search button{padding:0 14px}
+  .af-home section{margin-top:30px}.theme-doc-markdown{font-size:16px}.af-links{column-gap:16px}
+  .navbar__logo{width:104px;margin-right:8px}.navbar__title{padding-left:8px}
 }
+@media(max-width:540px){.navbar__title{display:none}.navbar__search-input:not(:focus){width:40px}.navbar__search-input:focus{width:42vw}.navbar:has(.navbar__search-input:focus) .navbar__brand{display:none}}

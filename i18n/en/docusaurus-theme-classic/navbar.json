@@ -1,12 +1,16 @@
 {
   "title": {
-    "message": "AFitBot Docs",
+    "message": "Docs",
     "description": "The title in the navbar"
   },
   "logo.alt": {
     "message": "AFitBot Logo",
     "description": "The alt text of navbar logo"
   },
+  "item.label.概览": {"message":"Overview"},
+  "item.label.产品文档": {"message":"Products"},
+  "item.label.支持与下载": {"message":"Support"},
+  "item.label.下载中心": {"message":"Downloads"},
   "item.label.GitHub": {
     "message": "GitHub",
     "description": "Navbar item with label GitHub"

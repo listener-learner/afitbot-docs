@@ -81,14 +81,15 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'AFitBot 文档',
-        logo: {alt: 'AFitBot Logo', src: 'img/afitbot/logo/mark-color.png'},
+        title: '文档中心',
+        logo: {alt: 'AFitBot Logo', src: 'img/afitbot/logo/wordmark-color.png', srcDark: 'img/afitbot/logo/wordmark-white.png'},
         items: [
-          {
-            href: `https://github.com/${GITHUB_USER}/${REPO}`,
-            label: 'GitHub',
-            position: 'right',
-          },
+          {to: '/docs/intro/overview', label: '概览', position: 'left'},
+          {type: 'dropdown', label: '产品文档', position: 'left', items: ['Smith','Mate','Vision'].map(label => ({label, to: `/docs/products/${label.toLowerCase()}`}))},
+          {to: '/docs/support', label: '支持与下载', position: 'left'},
+          {to: '/downloads', label: '下载中心', position: 'left'},
+          {type: 'search', position: 'right'},
+          {type: 'localeDropdown', position: 'right'},
         ],
       },
       footer: {

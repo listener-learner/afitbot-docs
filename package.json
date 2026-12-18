@@ -5,7 +5,8 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "docusaurus build",
+    "build": "docusaurus build && node scripts/manuals.cjs",
+    "manuals": "node scripts/manuals.cjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
@@ -26,7 +27,14 @@
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
-    "@docusaurus/types": "3.10.2"
+    "@docusaurus/types": "3.10.2",
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/outfit": "5.3.1",
+    "@myriaddreamin/typst-ts-node-compiler": "0.7.0",
+    "cheerio": "1.0.0",
+    "qrcode": "^1.5.4",
+    "sharp": "0.34.3",
+    "wawoff2": "2.0.1"
   },
   "browserslist": {
     "production": [

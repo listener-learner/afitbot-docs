@@ -6,7 +6,9 @@ sidebar_label: Support & Downloads
 
 Support Centre
 
-## Support & Downloads
+[Download offline product guides in English or Chinese](/downloads)
+
+<Safety level="note">Product information covers features and specifications only. Read the installation and safety instructions for your model before setting up or using it.</Safety>
 
 Product support for AFitBot Vision, Smith and Mate. Download the app, browse common issues by product, or reach our support team directly.
 

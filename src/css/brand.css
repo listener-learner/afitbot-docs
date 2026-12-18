@@ -1,0 +1,71 @@
+/* AFitBot brand 1.0 | color roles; place data-af-theme on the local surface */
+:root{
+  --af-color-brand:#5151FC;
+  --af-color-bright:#6E4CF5;
+  --af-color-lilac:#EFEDFF;
+  --af-color-white:#FFFFFF;
+  --af-color-ink:#19181F;
+  --af-color-graphite:#25242C;
+  --af-color-secondary:#62616C;
+  --af-color-mist:#F8F8FB;
+  --af-color-night:#09090D;
+  --af-color-coal:#14141A;
+  --af-color-pale:#C4C4D3;
+  --af-color-linkDark:#A5A5FF;
+  --af-color-hover:#2F2FD4;
+  --af-color-pressed:#2525AE;
+  --af-color-line:#DEDEE8;
+  --af-color-lineDark:#393942;
+  --af-color-outline:#747480;
+  --af-color-outlineDark:#898997;
+  --af-color-green:#176140;
+  --af-color-amber:#805100;
+  --af-color-red:#B42338;
+  --af-color-mint:#32E58D;
+  --af-color-yellow:#FFD83D;
+  --af-color-rose:#FF536B;
+}
+:root,[data-af-theme="light"]{
+  --af-canvas:var(--af-color-white);
+  --af-surface:var(--af-color-mist);
+  --af-card:var(--af-color-white);
+  --af-overlay:var(--af-color-white);
+  --af-text:var(--af-color-ink);
+  --af-body:var(--af-color-secondary);
+  --af-link:var(--af-color-brand);
+  --af-divider:var(--af-color-line);
+  --af-controlBorder:var(--af-color-outline);
+  --af-focus:var(--af-color-ink);
+  --af-success:var(--af-color-green);
+  --af-warning:var(--af-color-amber);
+  --af-error:var(--af-color-red);
+  --af-action:var(--af-color-brand);
+  --af-onAction:var(--af-color-white);
+  --af-actionHover:var(--af-color-hover);
+  --af-actionPressed:var(--af-color-pressed);
+  --af-onBrand:var(--af-color-white);
+  --af-reverseAction:var(--af-color-white);
+  --af-onReverseAction:var(--af-color-ink);
+}
+[data-theme="dark"], [data-af-theme="dark"]{
+  --af-canvas:var(--af-color-night);
+  --af-surface:var(--af-color-coal);
+  --af-card:var(--af-color-ink);
+  --af-overlay:var(--af-color-graphite);
+  --af-text:var(--af-color-white);
+  --af-body:var(--af-color-pale);
+  --af-link:var(--af-color-linkDark);
+  --af-divider:var(--af-color-lineDark);
+  --af-controlBorder:var(--af-color-outlineDark);
+  --af-focus:var(--af-color-white);
+  --af-success:var(--af-color-mint);
+  --af-warning:var(--af-color-yellow);
+  --af-error:var(--af-color-rose);
+  --af-action:var(--af-color-brand);
+  --af-onAction:var(--af-color-white);
+  --af-actionHover:var(--af-color-hover);
+  --af-actionPressed:var(--af-color-pressed);
+  --af-onBrand:var(--af-color-white);
+  --af-reverseAction:var(--af-color-white);
+  --af-onReverseAction:var(--af-color-ink);
+}

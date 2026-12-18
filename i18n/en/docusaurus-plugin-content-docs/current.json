@@ -11,10 +11,6 @@
     "message": "Products",
     "description": "The label for category '产品' in sidebar 'docs'"
   },
-  "sidebar.docs.category.关于沸宝": {
-    "message": "About Feibao",
-    "description": "The label for category '关于沸宝' in sidebar 'docs'"
-  },
   "sidebar.docs.category.支持与下载": {
     "message": "Support & Downloads",
     "description": "The label for category '支持与下载' in sidebar 'docs'"

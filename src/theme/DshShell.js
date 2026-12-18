@@ -17,7 +17,6 @@ function Icon({children}) {
 const IcoGrid = () => <Icon><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></Icon>;
 const IcoBook = () => <Icon><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></Icon>;
 const IcoPlug = () => <Icon><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></Icon>;
-const IcoUsers = () => <Icon><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 0 7.75"/></Icon>;
 const IcoBolt = () => <Icon><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></Icon>;
 const IcoTerminal = () => <Icon><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></Icon>;
 const IcoSettings = () => <Icon><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></Icon>;
@@ -34,7 +33,6 @@ const productNav = [
 ];
 const resourceNav = [
   {label: ['认识 AFitBot', 'About AFitBot'], to: '/docs/intro/overview', icon: <IcoBolt/>},
-  {label: ['关于沸宝', 'About Feibao'], to: '/docs/company/about', icon: <IcoUsers/>},
   {label: ['支持与下载', 'Support & Downloads'], to: '/docs/support', icon: <IcoSettings/>},
   {label: ['隐私政策', 'Privacy Policy'], to: '/docs/legal/privacy', icon: <IcoBook/>},
   {label: ['服务条款', 'Terms of Service'], to: '/docs/legal/terms', icon: <IcoBook/>},
@@ -52,7 +50,6 @@ const DOC_TITLES = {
   '/docs/intro/overview': ['认识 AFitBot', 'Overview'],
   '/docs/products/smith': ['AFitBot Smith 智能史密斯', 'AFitBot Smith'],
   '/docs/products/vision': ['AFitBot Vision 智能健身应用', 'AFitBot Vision'],
-  '/docs/company/about': ['关于沸宝', 'About Feibao'],
   '/docs/support': ['支持与下载', 'Support & Downloads'],
   '/docs/legal/privacy': ['隐私政策', 'Privacy Policy'],
   '/docs/legal/terms': ['服务条款', 'Terms of Service'],

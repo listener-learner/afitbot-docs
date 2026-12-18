@@ -20,12 +20,6 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: '关于沸宝',
-      link: {type: 'doc', id: 'company/about'},
-      items: ['company/about'],
-    },
-    {
-      type: 'category',
       label: '支持与下载',
       link: {type: 'doc', id: 'support/index'},
       items: ['support/index'],

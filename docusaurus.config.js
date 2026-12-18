@@ -106,7 +106,6 @@ const config = {
             title: '支持',
             items: [
               {label: '支持与下载', to: '/docs/support'},
-              {label: '关于沸宝', to: '/docs/company/about'},
             ],
           },
           {

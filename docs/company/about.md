@@ -3,6 +3,7 @@ id: about
 title: 关于沸宝
 sidebar_position: 1
 sidebar_label: 关于沸宝
+draft: true
 ---
 
 ![沸宝 / AFitBot](/img/afitbot/logo/wordmark-color.png "brand-logo")

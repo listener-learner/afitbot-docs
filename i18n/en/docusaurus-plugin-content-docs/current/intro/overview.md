@@ -10,7 +10,7 @@ Read the [safety notes](/docs/smith/safety) and check the [installation requirem
 
 ## 2. First use
 
-After installation has been checked, review [first use](/docs/smith/start) and [which app to use](/docs/software).
+After installation has been checked, review [Smith quick start](/docs/products/smith) and [which app to use](/docs/software).
 
 ## 3. First session
 

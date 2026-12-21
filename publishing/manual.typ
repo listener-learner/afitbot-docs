@@ -12,11 +12,17 @@
 #let logo = image("logo.png",width:36mm)
 #let small(body) = text(size:9pt,fill:muted,body)
 #let rule = line(length:100%,stroke:0.55pt+linecolor)
+#let product = if d.model == none {d.name} else {d.name + " " + d.model}
+#let manual = tr("用户使用手册", "User Manual")
 #logo #h(1fr) #small(d.code)
 #v(22mm)
-#text(size:54pt,weight:"bold",font:("Outfit",)+family)[#d.name]
+#text(size:54pt,weight:"bold",font:("Outfit",)+family)[#product]
 #v(3mm)
-#text(size:21pt,fill:blue,weight:"bold")[#tr("使用指南大纲 · 预览版","Guide outline · Preview")]
+#text(size:21pt,fill:blue,weight:"bold",if d.model != none {manual} else {tr("使用指南大纲 · 预览版","Guide outline · Preview")})
+#if d.model != none [
+  #v(3mm)
+  #small[#tr("产品型号", "Model"): #d.model · #tr("文档版本", "Document version"): #d.version]
+]
 #v(10mm)
 #if d.cover != none { image(d.cover,width:100%,height:107mm,fit:"contain") } else {
   v(18mm)
@@ -32,7 +38,9 @@
 #strong[#tr("参考版","Reference edition") · #d.lang] #h(1fr) #d.date
 #small(tr("本资料不替代对应型号的安装说明和安全手册。","Not a substitute for model-specific installation and safety instructions."))
 #pagebreak()
-#set page(header:[#small[AFitBot  /  #d.name #h(1fr) #d.code] #v(2mm) #rule],footer:[#rule #v(2mm) #small[docs.afitbot.com #h(1fr) #context counter(page).display("1 / 1",both:true)]])
+#let header-label = if d.model != none {manual} else {d.code}
+#let footer-label = if d.model != none {d.version} else {"docs.afitbot.com"}
+#set page(header:[#small[AFitBot #product #h(1fr) #header-label] #v(2mm) #rule],footer:[#rule #v(2mm) #small[#footer-label #h(1fr) #context counter(page).display("1 / 1",both:true)]])
 #set heading(numbering:"1.1.1")
 #let indent(level) = (level - 1) * 4mm
 #show heading: it => context {

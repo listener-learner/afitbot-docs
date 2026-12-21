@@ -4,10 +4,19 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 
+import guides from '@site/publishing/guides.json';
+const {Smith}=guides;
+
 export default function Reader(props){
   const en=useDocusaurusContext().i18n.currentLocale==='en';
   const {metadata}=useDoc();
-  return <Tools key={metadata.id} en={en}><Content {...props}/></Tools>;
+  return <Tools key={metadata.id} en={en}>
+    {metadata.id === 'products/smith' && <header className="af-manual-meta">
+      <strong>AFitBot Smith {Smith.model} · {en ? 'User Manual' : '用户使用手册'}</strong><br/>
+      <small>{en ? 'Model' : '型号'} {Smith.model} · {en ? 'Document version' : '文档版本'} v{Smith.version} · {en ? 'Updated' : '更新于'} <time dateTime={Smith.date}>{Smith.date}</time></small>
+    </header>}
+    <Content {...props}/>
+  </Tools>;
 }
 function Tools({en,children}){
   const t=(cn,us)=>en?us:cn;

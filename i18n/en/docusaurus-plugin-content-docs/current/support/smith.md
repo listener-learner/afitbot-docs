@@ -1,10 +1,26 @@
 ---
-title: "Smith issues"
+title: "Troubleshooting"
 ---
 
-## Power or resistance issue
+## No power or unresponsive screen
 
-Stop use if the screen is unresponsive or resistance is abnormal. Note the display state and when it occurred. Do not open the unit or repeat loaded tests.
+Stop use. Note which display is affected, whether a startup screen appeared and the last action. Do not open the unit.
+
+## Bar or cable sticks or makes unusual noises
+
+Stop training. Do not force or dismantle the mechanism. Note the affected side and movement and request service.
+
+## Unexpected weight or resistance
+
+Stop use. Do not repeat loaded tests. From a safe position, note the weight, units, mode and load status.
+
+## Network or device connection fails
+
+Check whether discovery, account binding or display connectivity failed. See [connection issues](/docs/support/connection).
+
+## Fault codes and service
+
+Save the complete code and message. See [error codes](/docs/support/errors) and contact [support](/docs/support/contact) if the fault is not confirmed cleared.
 
 ## No voice response {/* #voice */}
 

@@ -3,7 +3,7 @@ export default {
   docs: [
     'intro/overview',
     group('Smith 使用指南', require('./publishing/guides.json').Smith.sections.map(
-      ({label, items}) => group(label, items),
+      ({label, items}) => items.length === 1 ? items[0] : group(label, items),
     )),
     group('软件指南', [
       'software/index',
@@ -12,10 +12,10 @@ export default {
       'software/updates',
     ]),
     group('问题与支持', [
-      'support/index', 'support/smith', 'support/app', 'support/vision', 'support/connection',
+      'support/index', {type:'ref', id:'support/smith'}, 'support/app', 'support/vision', 'support/connection',
       'support/errors', 'support/service', 'support/contact',
     ]),
-    group('下载中心', [{type:'link', label:'软件与手册', href:'/downloads'}, 'resources/releases']),
+    group('下载中心', [{type:'link', label:'软件与手册', href:'/downloads'}, 'resources/releases', 'resources/editing-guide']),
     group('法律与政策', ['legal/privacy', 'legal/terms', 'legal/account-deletion']),
   ],
 };

@@ -1,5 +1,5 @@
 ---
-title: "Technical specifications"
+title: "Specifications"
 ---
 
 System features are listed separately from model-dependent values. Website figures do not establish installation clearance, structural capacity or training limits.

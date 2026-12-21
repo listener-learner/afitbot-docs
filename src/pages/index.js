@@ -5,7 +5,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 const topics = [
-  ['/docs/products/smith','Smith 使用指南','Smith guide','设备结构、安装准备与安全操作','Parts, setup and safety','M3 5h18v14H3z M7 5v14 M10 10h8 M10 14h5'],
+  ['/docs/products/smith','Smith 使用指南','Smith guide','快速入门、安装与故障排查','Quick start, installation and troubleshooting','M3 5h18v14H3z M7 5v14 M10 10h8 M10 14h5'],
   ['/docs/software','软件指南','Software guides','手机 App 与 Vision 训练端','Mobile app and Vision','M10 15H3V4h18v9 M6 20h4 M14 11h7v10h-7z'],
   ['/docs/support','问题与支持','Support','连接、动作识别与设备排查','Connectivity, tracking and device issues','M3 15v-3a9 9 0 0 1 18 0v5a4 4 0 0 1-4 4h-4 M3 12h4v6H3z M17 12h4v6h-4z'],
   ['/downloads','下载中心','Downloads','下载 App、离线手册与版本说明','Get the app, guides and release notes','M12 3v12 M7 10l5 5 5-5 M4 15v5h16v-5'],

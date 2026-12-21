@@ -52,7 +52,7 @@ function article(file){
 }
 async function guide(name,lang,fontBlobs){
   const spec=guides[name], base=path.join(build,lang==='en'?'en':'','docs');
-  const stem=`AFitBot-${name}-${lang}`;
+  const stem=require('../publishing/manualStem.cjs')(name,lang);
   const dir=path.resolve('.docusaurus','publishing',stem);
   fs.mkdirSync(dir,{recursive:true});
   const write=(file,data)=>fs.writeFileSync(path.join(dir,file),data);
@@ -66,10 +66,14 @@ async function guide(name,lang,fontBlobs){
     {kind:'chapter',body:lang==='en'?section.en:section.label},
     ...section.items.flatMap(id=>{
       const items=page(id);
-      items[0].kind='article';
+      if(section.items.length===1){
+        // Single-page chapters use their own H2s for the second-level contents.
+        items.shift();
+        for(const block of items)if(block.kind==='section')block.kind='article';
+      }else items[0].kind='article';
       return items;
     }),
-  ]).concat(spec.appendix.flatMap(page)) : spec.pages.flatMap(page);
+  ]) : spec.pages.flatMap(page);
   let imageCount=0;
   for(const block of blocks.filter(b=>b.kind==='figure')){
     block.src=`figure-${++imageCount}.png`;
@@ -78,7 +82,7 @@ async function guide(name,lang,fontBlobs){
   }
   const fallback=process.platform==='win32'?'Microsoft YaHei':process.platform==='darwin'?'PingFang SC':'Noto Sans CJK SC';
   const code=`AFB-${name.toUpperCase()}-${lang.toUpperCase()} · v${spec.version}`;
-  write('data.json',JSON.stringify({name,lang,cover,blocks,grouped,fallback,code,date:spec.date}));
+  write('data.json',JSON.stringify({name,lang,cover,blocks,grouped,fallback,code,date:spec.date,model:spec.model??null,version:`v${spec.version}`}));
   const compiler=NodeCompiler.create({workspace:dir,fontArgs:[{fontBlobs}]});
   const result=compiler.compile({mainFilePath:path.join(dir,'manual.typ')});
   result.printDiagnostics();if(result.hasError())throw Error(stem);

@@ -1,28 +1,59 @@
 ---
-title: "Smith overview"
+title: Quick start
 ---
 
-AFitBot Smith combines a guided bar and two cables on a single strength station. Two motors provide digital resistance. AFitBot Vision on the AI training display provides personal plans, demonstrations and feedback.
+[Installation](/docs/smith/setup) · [Safety](/docs/smith/safety) · [Controls](/docs/smith/controls) · [AI coaching](/docs/smith/coaching) · [Care](/docs/smith/cleaning) · [Troubleshooting](/docs/support/smith) · [Specifications](/docs/smith/specs)
 
-![AFitBot Smith](/img/afitbot/home-scenes/smith-hero-v2.webp)
+> Before your first workout, complete the [installation checks](/docs/smith/acceptance) and make sure you know how to [stop in an emergency](/docs/smith/emergency). If unsure, ask your installer first.
 
-## Meet Smith
+## Meet Smith {/* #parts */}
 
-- [Core systems](/docs/smith/systems): the guided bar, motors, displays and Vision.
-- [Training options and exercises](/docs/smith/training): compare presses, rows and other movements.
-- [Digital resistance and load control](/docs/smith/digital): settings, modes and actual performance.
-- [AI coaching and feedback](/docs/smith/coaching): planning, demonstrations, tracking and reports.
-- [A cable row session](/docs/smith/workout): compare planned and completed reps.
-- [Personal, family and studio use](/docs/smith/scenarios): shared equipment and personal records.
+![Smith with guided bar, dual cables and training display](/img/afitbot/home-scenes/smith-hero-v2.webp)
 
-## Find a task
+Use the training display to sign in, choose a class and watch demonstrations. Use the control panel to check resistance mode, weight and load status. Locate the bar, cables and attachments in the [parts guide](/docs/smith/parts). Ask your installer to point out the safety devices.
 
-- Installation: [specifications](/docs/smith/specs), [site measurements](/docs/smith/setup) and [handover](/docs/smith/acceptance).
-- Training: [pre-use checks](/docs/smith/precheck), [control panel](/docs/smith/controls) and [session workflow](/docs/smith/session).
-- After use: [maintenance](/docs/smith/care) or [troubleshooting](/docs/support/smith).
+## Power on and prepare {/* #power */}
 
-## Where to start
+Complete the [pre-use checks](/docs/smith/precheck). Follow the supplied power-on instructions and wait for initialization. If the screen stays blank or a fault persists, [troubleshoot](/docs/support/smith) before continuing.
 
-Read [safety notes](/docs/smith/safety) before operating Smith. This overview does not replace the installation and safety manuals.
+## Sign in with face recognition {/* #face */}
 
-See [Quick start](/docs/intro/overview) for the first session and [Vision](/docs/products/vision) for motion tracking and rep counting.
+1. If face enrollment is available, check the account, review the consent notice and follow the prompts to enroll.
+2. On your next visit, face the training display camera. Check the name or profile photo.
+3. Switch users if another profile appears. If recognition fails, use another available [sign-in method](/docs/software/vision/login).
+
+## Choose a class {/* #courses */}
+
+- **Follow a recommendation:** Open today's class and review exercises, sets and equipment.
+- **Pick your own:** Browse the [class list](/docs/software/vision/courses), select a class or exercise and watch the demonstration before opening the workout.
+- **Train freely:** If available, choose free training to work out without a class.
+
+## Switch between bar and cables {/* #switch */}
+
+Check whether the demonstration calls for the [guided bar](/docs/smith/bar-use) or [cables](/docs/smith/cable-use). Stop moving, unload according to the supplied instructions and confirm the equipment is secure. Follow the display prompts to select the equipment. Check attachments and weight before starting.
+
+> Changing equipment is different from [changing resistance mode](/docs/smith/switch-mode). Never switch equipment or attachments if you cannot confirm the load is off.
+
+## Set the weight {/* #weight */}
+
+Check the equipment, mode and units on the control panel. [Set the target weight](/docs/smith/adjust), verify it and follow the prompts to apply resistance. A target value does not confirm an active load. Check the status before moving.
+
+## Wake and use voice control {/* #voice */}
+
+Check the wake phrase and commands for your selected language on the device. With the equipment safely stopped, say the wake phrase, wait for a response and give one command. These are tasks, not literal phrases.
+
+| Task | What to check |
+| --- | --- |
+| Adjust weight | Verify the target and units. |
+| Load or unload, if supported | Confirm completion on the control panel. |
+| No response | Do not repeat commands. See [voice issues](/docs/support/smith#voice). |
+
+Voice control is not an emergency stop. See [voice controls](/docs/smith/voice-use).
+
+## Start training {/* #train */}
+
+Check your position and range of motion against the demonstration. Start when ready. Supported exercises may show counts or cues. Stop movement safely before pausing a class. Check the equipment and load again before resuming. Pausing a class does not confirm unloading.
+
+## Finish training {/* #finish */}
+
+Unload safely and return the equipment to its resting position according to the supplied instructions. End the class and check the profile, exercises and sets in your [report](/docs/software/vision/report). Sign out on shared equipment and follow the shutdown instructions.

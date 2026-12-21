@@ -35,13 +35,13 @@
   "sidebar.docs.category.硬件与技术规格": {
     "message": "Hardware and specifications"
   },
-  "sidebar.docs.category.安装与首次使用": {
-    "message": "Installation and first use"
+  "sidebar.docs.category.安装指南": {
+    "message": "Installation"
   },
   "sidebar.docs.category.设备操作": {
     "message": "Operating Smith"
   },
-  "sidebar.docs.category.清洁与维护": {
-    "message": "Cleaning and maintenance"
+  "sidebar.docs.category.保养与维护": {
+    "message": "Care and maintenance"
   }
 }

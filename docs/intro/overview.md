@@ -10,7 +10,7 @@ title: "快速入门"
 
 ## 2. 第一次使用
 
-完成安装验收后，查看[首次使用](/docs/smith/start)，了解[手机端和训练端的分工](/docs/software)。
+完成安装验收后，查看[Smith 快速入门](/docs/products/smith)，了解[手机端和训练端的分工](/docs/software)。
 
 ## 3. 开始训练
 

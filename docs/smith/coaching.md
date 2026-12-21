@@ -1,8 +1,16 @@
 ---
-title: "AI 训练系统概述"
+title: "智能训练"
 ---
 
 Smith 的 AI 教练把训练计划、动作示范和训练报告连接起来。它不替代设备的安全保护，也不能确认所有动作都正确。
+
+## 使用 AI 训练屏
+
+进入 [Vision](/docs/products/vision)，确认当前用户并检查[摄像头取景](/docs/software/vision/camera)。在控制屏上确认实际负载，不要把课程建议重量当成设备当前重量。
+
+## 连接 AFitBot App
+
+在手机上登录个人账号，按[设备连接指南](/docs/software/app/devices)选择对应设备。多人共用时，先核对训练屏和手机上的账号。
 
 ## 训练前：看计划和示范
 

@@ -1,109 +1,31 @@
 {
   "Smith": {
-    "version": "0.3",
+    "model": "X1",
+    "version": "2.1.0",
     "date": "2026-12-21",
     "sections": [
       {
-        "label": "产品介绍",
-        "en": "Meet Smith",
-        "items": [
-          "products/smith",
-          "smith/design",
-          "smith/systems",
-          "smith/training",
-          "smith/muscles",
-          "smith/scenarios"
-        ]
+        "label": "快速入门", "en": "Quick start", "items": ["products/smith"]
       },
       {
-        "label": "数字力量系统",
-        "en": "Digital resistance",
-        "items": [
-          "smith/digital",
-          "smith/motors",
-          "smith/terminals",
-          "smith/voice",
-          "smith/resistance",
-          "smith/smart-load",
-          "smith/load-safety",
-          "smith/force"
-        ]
+        "label": "安全须知", "en": "Safety",
+        "items": ["smith/safety", "smith/precheck", "smith/protection", "smith/emergency"]
       },
       {
-        "label": "AI 训练指导",
-        "en": "AI coaching",
-        "items": [
-          "smith/coaching",
-          "smith/ai-display",
-          "smith/plan",
-          "smith/library",
-          "smith/tracking",
-          "smith/cues",
-          "smith/progress",
-          "smith/next-plan",
-          "smith/workout"
-        ]
+        "label": "安装指南", "en": "Installation",
+        "items": ["smith/setup", "smith/unpack", "smith/install", "smith/power", "smith/acceptance"]
       },
       {
-        "label": "安全须知",
-        "en": "Safety",
-        "items": [
-          "smith/safety",
-          "smith/precheck",
-          "smith/protection",
-          "smith/emergency",
-          "smith/incident"
-        ]
+        "label": "设备操作", "en": "Operating Smith",
+        "items": ["smith/controls", "smith/bar-use", "smith/cable-use", "smith/adjust", "smith/switch-mode", "smith/voice-use", "smith/accessories", "smith/session"]
       },
+      {"label": "智能训练", "en": "AI training", "items": ["smith/coaching"]},
       {
-        "label": "硬件与技术规格",
-        "en": "Hardware and specifications",
-        "items": [
-          "smith/parts",
-          "smith/mechanics",
-          "smith/screens",
-          "smith/accessories",
-          "smith/specs"
-        ]
+        "label": "保养与维护", "en": "Care and maintenance",
+        "items": ["smith/cleaning", "smith/maintenance", "smith/repair"]
       },
-      {
-        "label": "安装与首次使用",
-        "en": "Installation and first use",
-        "items": [
-          "smith/setup",
-          "smith/unpack",
-          "smith/install",
-          "smith/power",
-          "smith/acceptance",
-          "smith/start"
-        ]
-      },
-      {
-        "label": "设备操作",
-        "en": "Operating Smith",
-        "items": [
-          "smith/controls",
-          "smith/bar-use",
-          "smith/cable-use",
-          "smith/adjust",
-          "smith/switch-mode",
-          "smith/voice-use",
-          "smith/session"
-        ]
-      },
-      {
-        "label": "清洁与维护",
-        "en": "Cleaning and maintenance",
-        "items": [
-          "smith/care",
-          "smith/cleaning",
-          "smith/maintenance",
-          "smith/repair"
-        ]
-      }
-    ],
-    "appendix": [
-      "support/smith"
+      {"label": "常见问题与故障排查", "en": "Troubleshooting", "items": ["support/smith"]},
+      {"label": "产品规格", "en": "Specifications", "items": ["smith/specs"]}
     ]
   },
   "App": {

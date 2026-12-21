@@ -1,22 +1,47 @@
 {
   "version.label": {
-    "message": "Next",
-    "description": "The label for version current"
+    "message": "Next"
   },
-  "sidebar.docs.category.概览": {
-    "message": "Overview",
-    "description": "The label for category '概览' in sidebar 'docs'"
+  "sidebar.docs.category.Smith 使用指南": {
+    "message": "Smith guide"
   },
-  "sidebar.docs.category.产品": {
-    "message": "Products",
-    "description": "The label for category '产品' in sidebar 'docs'"
+  "sidebar.docs.category.产品介绍": {
+    "message": "Meet Smith"
   },
-  "sidebar.docs.category.支持与下载": {
-    "message": "Support & Downloads",
-    "description": "The label for category '支持与下载' in sidebar 'docs'"
+  "sidebar.docs.category.软件指南": {
+    "message": "Software guides"
+  },
+  "sidebar.docs.category.问题与支持": {
+    "message": "Support"
+  },
+  "sidebar.docs.category.下载中心": {
+    "message": "Downloads"
+  },
+  "sidebar.docs.link.软件与手册": {
+    "message": "Apps and manuals"
   },
   "sidebar.docs.category.法律与政策": {
-    "message": "Legal & Policies",
-    "description": "The label for category '法律与政策' in sidebar 'docs'"
+    "message": "Legal and policies"
+  },
+  "sidebar.docs.category.数字力量系统": {
+    "message": "Digital resistance"
+  },
+  "sidebar.docs.category.AI 训练指导": {
+    "message": "AI coaching"
+  },
+  "sidebar.docs.category.安全须知": {
+    "message": "Safety"
+  },
+  "sidebar.docs.category.硬件与技术规格": {
+    "message": "Hardware and specifications"
+  },
+  "sidebar.docs.category.安装与首次使用": {
+    "message": "Installation and first use"
+  },
+  "sidebar.docs.category.设备操作": {
+    "message": "Operating Smith"
+  },
+  "sidebar.docs.category.清洁与维护": {
+    "message": "Cleaning and maintenance"
   }
 }

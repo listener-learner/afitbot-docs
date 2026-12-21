@@ -1,80 +1,33 @@
 ---
-id: index
-title: Support & Downloads
-sidebar_label: Support & Downloads
+title: "Frequently asked questions"
 ---
 
-Support Centre
+Find a symptom below or [contact support](/docs/support/contact).
 
-[Download offline product guides in English or Chinese](/downloads)
+## Why is my movement not detected? {/* #the-app-is-not-recognising-my-movement */}
 
-<Safety level="note">Product information covers features and specifications only. Read the installation and safety instructions for your model before setting up or using it.</Safety>
+[View troubleshooting steps](/docs/support/vision)
 
-Product support for AFitBot Vision and Smith. Download the app, browse common issues by product, or reach our support team directly.
+## Why is the count wrong? {/* #rep-counts-look-wrong */}
 
-### AFitBot App
+[View troubleshooting steps](/docs/support/vision#reps)
 
-For iOS and Android. AFitBot Vision comes preinstalled on Smith — no separate installation required.
+## How can I export or delete my data? {/* #how-do-i-export-or-delete-my-data */}
 
-### Common Issues
+[View troubleshooting steps](/docs/support/app#data)
 
-#### AFitBot Vision
+## Why is voice control not responding? {/* #the-machine-does-not-respond-to-voice-commands */}
 
-#### The app is not recognising my movement.
+[View troubleshooting steps](/docs/support/smith#voice)
 
-Place the phone so your whole body is visible from head to feet, about 2–3 m away. Improve lighting, avoid backlighting a window, and keep the camera lens clean. See the calibration video above. Recognition quality drops with very loose clothing, multiple people in frame, or heavy occlusion.
+## What if a firmware update fails? {/* #firmware-update-failed */}
 
-#### Rep counts look wrong.
+[View troubleshooting steps](/docs/support/smith#update)
 
-Counts depend on range of motion. Perform reps through a full, controlled range, and pause briefly at the top of the movement. If a specific movement is consistently miscounted, send us the session ID from your history so we can review the model behaviour.
+## Can I roll back? {/* #can-i-roll-back-to-an-older-version */}
 
-#### How do I export or delete my data?
+[View troubleshooting steps](/docs/support/smith#update)
 
-Open your profile in AFitBot Vision and use Data & Privacy → Export or Delete. Deleting removes your training history and de-identified records from our systems in line with the privacy policy.
+## More help
 
-#### AFitBot Smith
-
-#### The machine does not respond to voice commands.
-
-Check that the microphone array is not covered, and confirm the device is online if you rely on cloud-assisted recognition. Offline commands remain available without a network.
-
-#### Firmware update failed.
-
-Keep the device powered and connected, then retry. Updates are signed and roll back automatically if verification fails — the previous version remains bootable. If it fails twice in a row, submit a ticket with the device serial number and the error code shown on screen.
-
-#### Can I roll back to an older version?
-
-Firmware can — contact support with your model and serial number and we will provide the correct signed image for a manual reflash. App downgrades are not supported, because training data written by a newer version may not open in an older one.
-
-#### General
-
-#### How fast will I get a reply?
-
-Within one business day for most enquiries. Quote requests that need configuration may take a little longer.
-
-#### Can I see the product in person?
-
-Yes — demos are available in Shenzhen by appointment, and we can arrange a remote live demo for overseas enquiries. Distributor partners also host demo units in selected territories.
-
-#### Which markets do you ship to?
-
-AFitBot products target North America, Europe and the Chinese mainland. Availability varies by product — ask us about your specific market.
-
-### Contact Us
-
-Reach the team by email or phone, any day of the year. Open a ticket when you need a tracked response.
-
-- Email info@afitbot.com Response Within One Business Day
-- SMS & Phone +86 186 6435 2630 Mon–Fri 09:00–18:30 (GMT+8)
-- Online Ticket Submit A Support Ticket
-
-##### Before You Submit
-
-- Device model and serial number
-- App version and firmware version
-- What you expected, and what actually happened
-- A photo or short video, if the issue is visual
-
-The more of this you include, the less likely we are to need a second round of questions.
-
-Images, short video or exported logs, up to 20 MB in total. Only attach footage you are comfortable sharing with the support team.
+[Connectivity](/docs/support/connection) · [Error codes](/docs/support/errors) · [Service](/docs/support/service) · [Downloads](/downloads)

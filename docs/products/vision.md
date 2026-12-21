@@ -1,68 +1,34 @@
 ---
-id: vision
-title: AFitBot Vision 智能健身应用
-sidebar_position: 3
-sidebar_label: AFitBot Vision 智能健身应用
+title: "AFitBot Vision"
 ---
 
-![AFitBot Vision 应用](/img/afitbot/home-scenes/vision-hero-app-v1.jpg)
+## 准备训练
 
-*AFitBot Vision 应用*
+选择支持识别的动作，确认摄像头画面能覆盖动作的起点和终点。避免逆光、遮挡和其他人进入画面。
 
-![课程库](/img/afitbot/vision/vision-ui-all-courses.webp)
+## 计次与反馈
 
-*课程库*
+对照演示查看动作范围，观察计次变化。一次关注一条动作提示，不要为追求计数而强行增加幅度。
 
-![动作库](/img/afitbot/vision/vision-ui-action-lib.webp)
+## 训练结束
 
-*动作库*
+核对本次训练的动作、组数与次数。若计数异常，查看[识别与计次问题](/docs/support/vision)。
 
-![训练计划](/img/afitbot/vision/vision-ui-training-self.webp)
+## 开始使用
 
-*训练计划*
+- [首次启动](/docs/software/vision/start)
+- [登录与账号切换](/docs/software/vision/login)
+- [主界面介绍](/docs/software/vision/home)
+- [摄像头与取景](/docs/software/vision/camera)
 
-![训练报告](/img/afitbot/vision/vision-ui-sports-data.webp)
+## 训练与设备
 
-*训练报告*
+- [训练准备](/docs/software/vision/prepare)
+- [课程与动作选择](/docs/software/vision/courses)
+- [AI 动作识别](/docs/software/vision/tracking)
+- [实时计次与纠姿](/docs/software/vision/feedback)
 
-## 个人训练指导 从课程选择到表现分析
+## 复盘与设置
 
-汇集训练课程、个人计划、动作识别与训练报告，为日常训练提供指导与反馈。支持在兼容的 Android 设备上下载安装，并已预装于 AFitBot Smith。
-
-### 记录训练表现 呈现复盘依据
-
-回顾完成情况与动作表现，了解值得关注的细节，为后续训练找到参考。
-
-A Wealth of Fitness Knowledge
-
-### 丰富健身知识库 支持深入理解训练
-
-AI 健身智能体内置丰富的健身百科资料，涵盖动作知识、训练方法与日常健身主题。通过对话查阅与理解相关知识，为训练中的疑问提供持续的知识支持。
-
-Classes That Move You
-
-### 精选训练课程 丰富日常选择
-
-浏览训练课程与动作示范，按兴趣与训练需求选择内容，为日常练习提供参考。
-
-A Plan That Starts with You
-
-### 依据个人目标 制定专属计划
-
-AI 结合个人目标与训练情况制定计划，明确课程安排，为持续训练提供清晰指引。
-
-AI Form Recognition
-
-### 识别动作表现 提供训练反馈
-
-支持 Smith 力量训练的动作识别，呈现动作表现与需要关注的细节。
-
-产品详情
-
-以下规格与服务信息保留原有研发阶段及地区说明。
-
-AFitBot Vision
-
-### 了解适合你的产品方案
-
-联系团队了解产品配置、供应情况与使用空间要求。
+- [训练报告](/docs/software/vision/report)
+- [系统设置与更新](/docs/software/vision/settings)

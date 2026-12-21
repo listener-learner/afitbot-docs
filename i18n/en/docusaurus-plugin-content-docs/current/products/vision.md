@@ -1,51 +1,34 @@
 ---
-id: vision
-title: AFitBot Vision
-sidebar_label: AFitBot Vision
+title: "AFitBot Vision"
 ---
 
-![AFitBot Vision](/img/afitbot/home-scenes/vision-hero-app-v1.jpg)
+## Prepare for training
 
-*AFitBot Vision*
+Choose a supported exercise. Frame both the start and end of the movement. Avoid backlighting, obstructions and other people in the frame.
 
-## Purpose in Your Training. Insight in Every Session.
+## Reps and cues
 
-Vision brings classes, personalised planning, AI form recognition and training reports into one experience—connecting the way you prepare with the way you reflect on your performance. Available to download for compatible Android devices, and preinstalled on AFitBot Smith.
+Compare your movement with the demonstration and watch the counter. Focus on one cue at a time. Do not force a wider range to register a rep.
 
-Perspective on Your Performance
+## After training
 
-### Reflect on Each Session. Insights to Shape What’s Next.
+Check exercises, sets and reps. If counts look wrong, see [tracking issues](/docs/support/vision).
 
-Each training report brings together your workout records and feedback on your form, providing a foundation for planning your next session.
+## Getting started
 
-A Wealth of Fitness Knowledge
+- [First launch](/docs/software/vision/start)
+- [Sign-in and profiles](/docs/software/vision/login)
+- [Training screen overview](/docs/software/vision/home)
+- [Camera framing](/docs/software/vision/camera)
 
-### An Extensive Knowledge Base. A Deeper Understanding of Training.
+## Training
 
-Built on an extensive library of fitness reference material, the AI fitness agent makes knowledge of exercises, training methods and everyday fitness accessible through conversation. Explore the principles behind your practice, with a knowledge base to draw on as questions arise.
+- [Before training](/docs/software/vision/prepare)
+- [Choosing exercises](/docs/software/vision/courses)
+- [Movement recognition](/docs/software/vision/tracking)
+- [Rep counting and cues](/docs/software/vision/feedback)
 
-A Personal Approach to Movement
+## Review and settings
 
-### Discover What Moves You.
-
-Guidance Shaped Around You
-
-### Your Ambitions. A Considered Plan.
-
-AI shapes a personal plan around your goals and training experience, translating your intentions into a structured schedule for consistent practice.
-
-Intelligence in Motion
-
-### Movement, Understood. Technique, in Focus.
-
-For strength training with Smith, AI form recognition highlights the details of your movement and areas that may need attention.
-
-Product Details
-
-Specifications and service details below retain their stated development and regional qualifications.
-
-AFitBot Vision
-
-### Explore the Possibilities.
-
-Speak with our team about product features, availability and the requirements of your training space.
+- [Workout report](/docs/software/vision/report)
+- [Settings and updates](/docs/software/vision/settings)

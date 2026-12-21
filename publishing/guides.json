@@ -1,0 +1,149 @@
+{
+  "Smith": {
+    "version": "0.3",
+    "date": "2026-12-21",
+    "sections": [
+      {
+        "label": "产品介绍",
+        "en": "Meet Smith",
+        "items": [
+          "products/smith",
+          "smith/design",
+          "smith/systems",
+          "smith/training",
+          "smith/muscles",
+          "smith/scenarios"
+        ]
+      },
+      {
+        "label": "数字力量系统",
+        "en": "Digital resistance",
+        "items": [
+          "smith/digital",
+          "smith/motors",
+          "smith/terminals",
+          "smith/voice",
+          "smith/resistance",
+          "smith/smart-load",
+          "smith/load-safety",
+          "smith/force"
+        ]
+      },
+      {
+        "label": "AI 训练指导",
+        "en": "AI coaching",
+        "items": [
+          "smith/coaching",
+          "smith/ai-display",
+          "smith/plan",
+          "smith/library",
+          "smith/tracking",
+          "smith/cues",
+          "smith/progress",
+          "smith/next-plan",
+          "smith/workout"
+        ]
+      },
+      {
+        "label": "安全须知",
+        "en": "Safety",
+        "items": [
+          "smith/safety",
+          "smith/precheck",
+          "smith/protection",
+          "smith/emergency",
+          "smith/incident"
+        ]
+      },
+      {
+        "label": "硬件与技术规格",
+        "en": "Hardware and specifications",
+        "items": [
+          "smith/parts",
+          "smith/mechanics",
+          "smith/screens",
+          "smith/accessories",
+          "smith/specs"
+        ]
+      },
+      {
+        "label": "安装与首次使用",
+        "en": "Installation and first use",
+        "items": [
+          "smith/setup",
+          "smith/unpack",
+          "smith/install",
+          "smith/power",
+          "smith/acceptance",
+          "smith/start"
+        ]
+      },
+      {
+        "label": "设备操作",
+        "en": "Operating Smith",
+        "items": [
+          "smith/controls",
+          "smith/bar-use",
+          "smith/cable-use",
+          "smith/adjust",
+          "smith/switch-mode",
+          "smith/voice-use",
+          "smith/session"
+        ]
+      },
+      {
+        "label": "清洁与维护",
+        "en": "Cleaning and maintenance",
+        "items": [
+          "smith/care",
+          "smith/cleaning",
+          "smith/maintenance",
+          "smith/repair"
+        ]
+      }
+    ],
+    "appendix": [
+      "support/smith"
+    ]
+  },
+  "App": {
+    "version": "0.1",
+    "date": "2026-12-21",
+    "pages": [
+      "software/app",
+      "software/app/install",
+      "software/app/login",
+      "software/app/home",
+      "software/app/profile",
+      "software/app/devices",
+      "software/app/plan",
+      "software/app/history",
+      "software/app/analysis",
+      "software/app/settings",
+      "software/app/privacy",
+      "support/app",
+      "support/connection",
+      "software/updates"
+    ]
+  },
+  "Vision": {
+    "version": "0.1",
+    "date": "2026-12-21",
+    "pages": [
+      "products/vision",
+      "software/vision/start",
+      "software/vision/login",
+      "software/vision/home",
+      "software/vision/camera",
+      "software/vision/prepare",
+      "software/vision/courses",
+      "software/vision/tracking",
+      "software/vision/feedback",
+      "software/vision/report",
+      "software/vision/settings",
+      "support/vision",
+      "support/connection",
+      "software/updates"
+    ]
+  }
+}

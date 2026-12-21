@@ -4,45 +4,45 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
-const questions = [
-  ['应用识别不到我的动作', 'the-app-is-not-recognising-my-movement', 'Why isn’t Vision detecting my movements?'],
-  ['设备不响应语音指令', 'the-machine-does-not-respond-to-voice-commands', 'Why isn’t Smith responding to voice commands?'],
-  ['固件升级失败', 'firmware-update-failed', 'What if a firmware update fails?'],
-  ['如何导出或删除我的数据', 'how-do-i-export-or-delete-my-data', 'How can I export or delete my data?'],
+const topics = [
+  ['/docs/products/smith','Smith 使用指南','Smith guide','设备结构、安装准备与安全操作','Parts, setup and safety','M3 5h18v14H3z M7 5v14 M10 10h8 M10 14h5'],
+  ['/docs/software','软件指南','Software guides','手机 App 与 Vision 训练端','Mobile app and Vision','M10 15H3V4h18v9 M6 20h4 M14 11h7v10h-7z'],
+  ['/docs/support','问题与支持','Support','连接、动作识别与设备排查','Connectivity, tracking and device issues','M3 15v-3a9 9 0 0 1 18 0v5a4 4 0 0 1-4 4h-4 M3 12h4v6H3z M17 12h4v6h-4z'],
+  ['/downloads','下载中心','Downloads','下载 App、离线手册与版本说明','Get the app, guides and release notes','M12 3v12 M7 10l5 5 5-5 M4 15v5h16v-5'],
 ];
-
-function Product({name, image, children}) {
-  return <Link className="af-product" to={`/docs/products/${name.toLowerCase()}`}>
-    <img src={`/img/afitbot/home-scenes/${image}`} alt=""/>
-    <div><h3>{name}<span aria-hidden="true">→</span></h3>{children}</div>
-  </Link>;
-}
-
+const questions = [
+  ['support/vision','Vision 识别不到我的动作怎么办？','Why isn’t Vision detecting my movements?'],
+  ['support/smith#voice','Smith 不响应语音指令怎么办？','Why isn’t Smith responding to voice commands?'],
+  ['support/connection','为什么两端的训练记录不同步？','Why are my workouts not syncing?'],
+  ['support/smith#update','固件升级失败怎么办？','What if a firmware update fails?'],
+  ['support/app#data','如何导出或删除我的数据？','How can I export or delete my data?'],
+];
 export default function Home() {
   const en = useDocusaurusContext().i18n.currentLocale === 'en';
   const t = (zh, english) => en ? english : zh;
   const action = useBaseUrl('/search');
-  return <Layout title={t('文档中心','Documentation')} description={t('查看 Smith 和 Vision 的产品说明、技术规格与常见问题。','Explore Smith and Vision documentation, specifications and troubleshooting.')}>
+  return <Layout title={t('帮助中心','Help Center')} description={t('Smith 设备、App、Vision 使用说明与问题排查。','Smith, App and Vision guides and troubleshooting.')}>
     <main className="af-home">
       <header className="af-hero">
-        <div className="af-kicker"><svg width="39" height="18" viewBox="0 0 39 18" fill="currentColor" aria-hidden="true">{[2,4,6,4,2].map((n,i)=><rect key={i} x={6*i} y={9-1.5*n} width="3" height={3*n} rx="1.5"/>)}<circle cx="33" cy="9" r="3"/></svg>AFitBot</div>
-        <h1>{t('产品文档与支持','Product guides & support')}</h1>
+        <div className="af-kicker">{t('AFitBot 帮助中心','AFitBot Help Center')}</div>
+        <h1>{t('你需要什么帮助？','How can we help?')}</h1>
         <form className="af-search" role="search" action={action}>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-          <input type="search" required name="q" aria-label={t('搜索文档','Search docs')} placeholder={t('搜索产品、功能或常见问题','Search products, features and FAQs')}/>
+          <input type="search" required name="q" aria-label={t('搜索文档','Search docs')} placeholder={t('搜索功能、问题或错误代码','Search features, issues or error codes')}/>
           <button type="submit">{t('搜索','Search')}</button>
         </form>
-        <div className="af-links"><Link to="/docs/intro/overview">{t('认识 AFitBot','Explore AFitBot')}</Link><Link to="/downloads">{t('下载中心','Downloads')}</Link><a href="mailto:info@afitbot.com">{t('联系支持','Contact us')}</a></div>
+        <div className="af-links"><Link to="/docs/intro/overview">{t('快速入门','Quick start')}</Link><Link to="/docs/smith/setup">{t('安装准备','Installation')}</Link><Link to="/docs/software/app">AFitBot App</Link><Link to="/docs/products/vision">AFitBot Vision</Link></div>
       </header>
-      <section><h2>{t('按产品浏览','Browse by product')}</h2>
-        <div className="af-grid">
-          <Product name="Smith" image="smith-hero-v2.webp">{t('智能史密斯 · 阻力模式与设备规格','Strength station · Resistance modes and specs')}</Product>
-          <Product name="Vision" image="vision-hero-app-v1.jpg">{t('健身应用 · 训练计划与动作识别','Fitness app · Plans and motion tracking')}</Product>
-        </div>
-      </section>
+      <section><h2>{t('分类浏览','Browse by topic')}</h2><div className="af-grid">
+        {topics.map(([url,zh,us,cnDesc,enDesc,path])=><Link className="af-product" key={url} to={url}><div>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true"><path d={path}/></svg>
+          <h3>{t(zh,us)}<span aria-hidden="true">→</span></h3>{t(cnDesc,enDesc)}</div></Link>)}
+      </div></section>
       <section><h2>{t('常见问题','Frequently asked questions')}</h2>
-        {questions.map(([zh, id, text])=><Link className="af-row" key={id} to={`/docs/support#${en?id:zh}`}>{t(zh+'？',text)}<span aria-hidden="true">→</span></Link>)}
+        {questions.map(([url,zh,us])=><Link className="af-row" key={url} to={'/docs/'+url}>{t(zh,us)}<span aria-hidden="true">→</span></Link>)}
+        <p className="af-links">{t('仍未解决？','Still need help?')}<Link to="/docs/support/contact">{t('联系技术支持','Contact support')}</Link></p>
       </section>
+      <section className="af-policy"><h2>{t('法律与政策','Legal and policies')}</h2><div className="af-links"><Link to="/docs/legal/privacy">{t('隐私政策','Privacy policy')}</Link><Link to="/docs/legal/terms">{t('服务条款','Terms of service')}</Link><Link to="/docs/legal/account-deletion">{t('账号删除','Account deletion')}</Link></div></section>
     </main>
   </Layout>;
 }

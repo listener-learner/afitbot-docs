@@ -7,7 +7,7 @@ const REPO = 'afitbot-docs';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'AFitBot',
-  tagline: 'AI 原生的居家训练软硬件 —— 你的居家训练，有了 AI 教练。',
+  tagline: 'AFitBot Help Center',
   favicon: 'img/afitbot/favicon-32.png',
 
   future: {v4: true},
@@ -51,7 +51,7 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          editUrl: `https://github.com/${GITHUB_USER}/${REPO}/edit/main/`,
+          sidebarCollapsible: true,
         },
         blog: false,
         theme: {customCss: './src/css/custom.css'},
@@ -59,12 +59,22 @@ const config = {
     ],
   ],
 
+  clientModules: [require.resolve('./src/legacyRoutes.js')],
   plugins: [
+    function helpSearch() {
+      return {
+        name: 'help-search',
+        configureWebpack() {
+          return {resolve:{alias:{'../utils/sortSearchResults$':require.resolve('./src/searchResults.js')}}};
+        },
+      };
+    },
     [
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
         hashed: true,
         indexDocs: true,
+        indexPages: true,
         indexBlog: false,
         language: ['zh', 'en'],
         docsRouteBasePath: '/docs',
@@ -76,17 +86,18 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: 'img/afitbot/og-cover.png',
+      tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 4},
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: '文档中心',
+        title: '帮助中心',
         logo: {alt: 'AFitBot Logo', src: 'img/afitbot/logo/wordmark-color.png', srcDark: 'img/afitbot/logo/wordmark-white.png'},
         items: [
-          {to: '/docs/intro/overview', label: '概览', position: 'left'},
-          {type: 'dropdown', label: '产品文档', position: 'left', items: ['Smith','Vision'].map(label => ({label, to: `/docs/products/${label.toLowerCase()}`}))},
-          {to: '/docs/support', label: '支持与下载', position: 'left'},
+          {to: '/docs/products/smith', label: 'Smith 使用指南', position: 'left', activeBaseRegex: '/docs/(products/smith|smith/)'},
+          {to: '/docs/software', label: '软件指南', position: 'left', activeBaseRegex: '/docs/(software|products/vision)'},
+          {to: '/docs/support', label: '问题与支持', position: 'left'},
           {to: '/downloads', label: '下载中心', position: 'left'},
           {type: 'search', position: 'right'},
           {type: 'localeDropdown', position: 'right'},
@@ -99,13 +110,16 @@ const config = {
             title: '产品',
             items: [
               {label: '智能史密斯 Smith', to: '/docs/products/smith'},
+              {label: 'AFitBot App', to: '/docs/software/app'},
               {label: '健身应用 Vision', to: '/docs/products/vision'},
             ],
           },
           {
             title: '支持',
             items: [
-              {label: '支持与下载', to: '/docs/support'},
+              {label: '问题与支持', to: '/docs/support'},
+              {label: '下载中心', to: '/downloads'},
+              {label: '联系技术支持', to: '/docs/support/contact'},
             ],
           },
           {

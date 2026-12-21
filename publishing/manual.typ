@@ -16,9 +16,17 @@
 #v(22mm)
 #text(size:54pt,weight:"bold",font:("Outfit",)+family)[#d.name]
 #v(3mm)
-#text(size:21pt,fill:blue,weight:"bold")[#tr("产品资料与常见问题","Product guide & support")]
+#text(size:21pt,fill:blue,weight:"bold")[#tr("使用指南大纲 · 预览版","Guide outline · Preview")]
 #v(10mm)
-#image(d.cover,width:100%,height:107mm,fit:"contain")
+#if d.cover != none { image(d.cover,width:100%,height:107mm,fit:"contain") } else {
+  v(18mm)
+  for b in d.blocks.filter(x=>x.kind=="chapter").slice(0,4) {
+    rule
+    v(3mm)
+    text(size:15pt,b.body)
+    v(5mm)
+  }
+}
 #v(1fr)
 #line(length:100%,stroke:2pt+blue)
 #strong[#tr("参考版","Reference edition") · #d.lang] #h(1fr) #d.date
@@ -46,9 +54,9 @@
     let pg = loc.page()
     let major = item.level==1
     entries.push((num:num,pg:pg,y:loc.position().y.pt()))
-    block(width:100%,below:0pt,above:if major {7pt} else {1pt},inset:(left:if major {3mm} else {9mm},right:3mm,y:7pt),fill:if major {rgb("efedff")} else {white})[
+    block(width:100%,below:0pt,above:if major {4pt} else {1pt},inset:(left:if major {3mm} else {9mm},right:3mm,y:3pt),fill:if major {rgb("efedff")} else {white})[
       #set text(size:if major {12pt} else {10.5pt},weight:if major {"bold"} else {"regular"})
-      #grid(columns:(14mm,1fr,10mm),text(fill:blue,num),item.body,align(right,str(pg)))
+      #link(loc,grid(columns:(14mm,1fr,10mm),text(fill:blue,num),item.body,align(right,str(pg))))
     ]
   }
   [#metadata(entries) <indexdata>]
@@ -57,12 +65,11 @@
 #let body-leading = if en {1.18em} else {1.38em}
 #let depth = 1
 #for b in d.blocks {
-  if b.kind=="chapter" {
-    pagebreak(weak:true)
-    depth = 1
-    heading(level:1,b.body)
+  if b.kind=="chapter" or b.kind=="article" {
+    depth = if b.kind=="chapter" {1} else {2}
+    heading(level:depth,b.body)
   } else if b.kind=="section" or b.kind=="label" {
-    depth = if b.kind=="section" or b.atRoot {2} else {3}
+    depth = if d.grouped {3} else if b.kind=="section" or b.atRoot {2} else {3}
     heading(level:depth,b.body)
   }
   else if b.kind=="figure" {
@@ -82,7 +89,9 @@
     // Local paragraph settings prevent headings and tables from inheriting body leading.
     block(width:100%,inset:(left:indent(depth) + 4mm),above:9pt,below:12pt)[
       #set par(leading:body-leading,spacing:1.25em)
-      #h(2em, weak:false)#b.body
+      #h(2em, weak:false)#for part in b.at("parts",default:((text:b.body),)) {
+        if "url" in part {link(part.url,text(fill:blue,part.text))} else {part.text}
+      }
     ]
   }
 }

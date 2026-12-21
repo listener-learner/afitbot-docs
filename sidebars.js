@@ -1,39 +1,21 @@
-// @ts-check
-
-/** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
-const sidebars = {
+const group = (label, items) => ({type: 'category', label, items});
+export default {
   docs: [
-    {
-      type: 'category',
-      label: '概览',
-      link: {type: 'doc', id: 'intro/overview'},
-      items: ['intro/overview'],
-    },
-    {
-      type: 'category',
-      label: '产品',
-      link: {type: 'doc', id: 'products/smith'},
-      items: [
-        'products/smith',
-        'products/vision',
-      ],
-    },
-    {
-      type: 'category',
-      label: '支持与下载',
-      link: {type: 'doc', id: 'support/index'},
-      items: ['support/index'],
-    },
-    {
-      type: 'category',
-      label: '法律与政策',
-      items: [
-        'legal/privacy',
-        'legal/terms',
-        'legal/account-deletion',
-      ],
-    },
+    'intro/overview',
+    group('Smith 使用指南', require('./publishing/guides.json').Smith.sections.map(
+      ({label, items}) => group(label, items),
+    )),
+    group('软件指南', [
+      'software/index',
+      group('AFitBot App', ['software/app', ...['install','login','home','profile','devices','plan','history','analysis','settings','privacy'].map(id => `software/app/${id}`)]),
+      group('AFitBot Vision', ['products/vision', ...['start','login','home','camera','prepare','courses','tracking','feedback','report','settings'].map(id => `software/vision/${id}`)]),
+      'software/updates',
+    ]),
+    group('问题与支持', [
+      'support/index', 'support/smith', 'support/app', 'support/vision', 'support/connection',
+      'support/errors', 'support/service', 'support/contact',
+    ]),
+    group('下载中心', [{type:'link', label:'软件与手册', href:'/downloads'}, 'resources/releases']),
+    group('法律与政策', ['legal/privacy', 'legal/terms', 'legal/account-deletion']),
   ],
 };
-
-export default sidebars;

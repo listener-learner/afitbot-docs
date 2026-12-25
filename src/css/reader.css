@@ -2,6 +2,10 @@
 .af-tools button,.af-file a{background:var(--af-card);border:1px solid var(--af-divider);border-radius:8px;padding:8px 12px;cursor:pointer;color:var(--af-link);font:inherit}
 .af-tools button:hover,.af-file a:hover{border-color:currentColor}
 .af-reader img[role=button],.af-slide img{cursor:zoom-in}
+.theme-doc-markdown .af-app-shot{max-width:420px;margin:20px auto 26px;text-align:center;break-inside:avoid}
+.af-app-shot p{margin:0}
+.theme-doc-markdown .af-app-shot img{width:100%;height:auto;max-height:none;border:1px solid var(--af-divider)}
+.af-app-shot figcaption{margin-top:9px;color:var(--af-body);font-size:14px;line-height:1.6}
 .af-lightbox{background:var(--af-card);color:var(--af-text);border:none;border-radius:14px;width:min(96vw,1280px);max-height:96dvh;text-align:center}
 .af-lightbox::backdrop{background:rgba(9,9,13,.85)}
 body:has(.af-lightbox[open]){overflow:hidden}
@@ -12,10 +16,41 @@ body:has(.af-lightbox[open]){overflow:hidden}
 .af-video :is(video,iframe){display:block;width:100%;aspect-ratio:16/9;border:none;border-radius:12px;background:var(--af-color-night)}
 .af-video figcaption{margin-top:8px}
 .af-print-url,.af-print-brand,.af-video .af-video-cover{display:none!important}
-.af-downloads{width:min(90%,840px);margin:48px auto}
-.af-downloads section{border-top:1px solid var(--af-divider);padding:26px 0 6px}
-.af-downloads h2{display:inline-block;margin:0 20px 0 0}
-.af-file strong{margin-right:auto}
+.af-downloads{width:min(92%,960px);margin:clamp(24px,4vw,54px) auto 64px}
+.af-downloads header,.af-manual{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.af-downloads h1{font-size:clamp(30px,3.4vw,44px);letter-spacing:-.03em;margin:0}
+.af-downloads h2{font-size:clamp(21px,2.4vw,26px);margin-bottom:8px}
+.af-downloads h3{font-size:20px;margin:0 0 4px}
+.af-downloads p{color:var(--af-body);margin:0 0 16px}
+.af-downloads section{border-top:1px solid var(--af-divider);padding-top:26px;margin-top:32px}
+.af-downloads header a,.af-download-help a{text-decoration:underline;text-underline-offset:4px}
+.af-stores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.af-stores a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px 16px;background:var(--af-surface);border:1px solid var(--af-divider);border-radius:14px;padding:20px 28px;color:var(--af-body);font-size:14px}
+.af-stores a:hover{border-color:var(--af-link);text-decoration:none}
+.af-stores img{object-fit:contain;display:block;flex-shrink:0}
+.af-store-qr{grid-column:2;grid-row:1/3;border-radius:6px}
+.af-downloads .af-download-help{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:14px 0 0}
+.af-manual{padding:20px 0}
+.af-manual+.af-manual{border-top:1px solid var(--af-divider)}
+.af-manual>div:first-child{flex:1 1 300px;min-width:0}
+.af-manual p{margin:0 0 2px;font-size:15px}
+.af-manual small,.af-downloads section>small{color:var(--af-body);font-size:14px;font-variant-numeric:tabular-nums}
+.af-manual .af-file{justify-content:flex-start;margin:0;gap:8px}
+.af-file a{white-space:nowrap}
+@media(max-width:800px){
+  .af-stores{grid-template-columns:1fr;gap:10px}
+  .af-stores a{padding:14px 18px}
+  .af-stores .af-store-qr{display:none}
+  .af-download-help>span{flex-basis:100%}
+  .af-manual{align-items:flex-start;flex-direction:column}
+  .af-manual>div:first-child{flex:auto}
+}
+@media(max-width:420px){
+  .af-stores a{padding:12px;column-gap:8px}
+  .af-stores span{font-size:13px}
+  .af-manual .af-file{gap:6px}
+  .af-file a{padding:9px 7px;font-size:13px}
+}
 .af-reader .alert{background:var(--af-surface);border:1px solid var(--af-divider);border-left:4px solid var(--tone,var(--af-link));color:var(--af-text);box-shadow:none}
 .af-reader .alert--warning{--tone:var(--af-warning)}
 .af-reader .alert--danger{--tone:var(--af-error)}
@@ -34,6 +69,8 @@ body:has(.af-lightbox[open]){overflow:hidden}
   tr,figure,.alert,img,.theme-doc-markdown p:has(img){break-inside:avoid}
   .theme-doc-markdown p:has(img){break-after:avoid}
   .theme-doc-markdown img{max-height:85mm!important;max-width:100%}
+  .theme-doc-markdown .af-app-shot{max-width:96mm}
+  .theme-doc-markdown .af-app-shot img{max-height:none!important}
   .theme-doc-markdown table{display:table!important;width:100%;font-size:9pt!important;table-layout:fixed}
   .theme-doc-markdown :is(td,th){overflow-wrap:anywhere;padding:5px}
   pre{white-space:pre-wrap;overflow-wrap:anywhere}

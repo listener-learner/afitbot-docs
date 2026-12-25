@@ -108,7 +108,7 @@
   },
   "App": {
     "version": "0.1",
-    "date": "2026-12-21",
+    "date": "2026-12-25",
     "pages": [
       "software/app",
       "software/app/install",
@@ -120,7 +120,9 @@
       "software/app/history",
       "software/app/analysis",
       "software/app/settings",
-      "software/app/privacy",
+      "software/app/privacy"
+    ],
+    "appendix": [
       "support/app",
       "support/connection",
       "software/updates"

@@ -31,6 +31,7 @@ function article(file){
   root.children().each((_,node)=>{
     const el=$(node), body=clean(el.text());
     if(el.is('header,h1'))return;
+    const appScreen=el.is('figure.af-app-shot');
     el.find('img').add(el.filter('img')).each((_,img)=>{
       const src=$(img).attr('src');
       if(!src)return;
@@ -38,9 +39,10 @@ function article(file){
       if(url.origin!=='https://docs.afitbot.com')return;
       const source=path.resolve(build,'.'+decodeURIComponent(url.pathname));
       if(!source.startsWith(build+path.sep))throw Error('Invalid image path: '+src);
-      blocks.push({kind:'figure',source,body:$(img).attr('alt')||title});
+      const caption=appScreen?clean(el.find('figcaption').text()):'';
+      blocks.push({kind:'figure',source,appScreen,body:caption||$(img).attr('alt')||title});
     });
-    if(!body)return;
+    if(appScreen||!body)return;
     if(el.is('h2'))blocks.push({kind:'section',body});
     else if(el.is('h3,h4'))blocks.push({kind:'label',atRoot:false,body});
     else if(el.is('blockquote,.alert'))blocks.push({kind:'notice',body,color:'805100'});
@@ -58,8 +60,9 @@ async function guide(name,lang,fontBlobs){
   const write=(file,data)=>fs.writeFileSync(path.join(dir,file),data);
   write('manual.typ',read('publishing/manual.typ'));
   write('logo.png',read('static/img/afitbot/logo/wordmark-color.png'));
-  const cover=name==='Smith'?'cover.jpg':null;
-  if(cover)write(cover,await sharp('static/img/afitbot/home-scenes/smith-hero-v2.webp').resize({width:1400,withoutEnlargement:true}).jpeg().toBuffer());
+  const cover=name==='Smith'||name==='App'?'cover.jpg':null;
+  if(name==='Smith')write(cover,await sharp('static/img/afitbot/home-scenes/smith-hero-v2.webp').resize({width:1400,withoutEnlargement:true}).jpeg().toBuffer());
+  if(name==='App')write(cover,read(`publishing/covers/app-${lang}.jpg`));
   const grouped=Boolean(spec.sections);
   const page=id=>article(path.join(base,id+'.html'));
   const blocks=grouped ? spec.sections.flatMap(section=>[
@@ -69,7 +72,11 @@ async function guide(name,lang,fontBlobs){
       items[0].kind='article';
       return items;
     }),
-  ]).concat(spec.appendix.flatMap(page)) : spec.pages.flatMap(page);
+  ]) : spec.pages.flatMap(page);
+  if(spec.appendix?.length){
+    if(!grouped)blocks.push({kind:'pagebreak'});
+    blocks.push(...spec.appendix.flatMap(page));
+  }
   let imageCount=0;
   for(const block of blocks.filter(b=>b.kind==='figure')){
     block.src=`figure-${++imageCount}.png`;

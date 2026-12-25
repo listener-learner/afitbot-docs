@@ -16,7 +16,7 @@
 #v(22mm)
 #text(size:54pt,weight:"bold",font:("Outfit",)+family)[#d.name]
 #v(3mm)
-#text(size:21pt,fill:blue,weight:"bold")[#tr("使用指南大纲 · 预览版","Guide outline · Preview")]
+#text(size:21pt,fill:blue,weight:"bold")[#tr("使用指南 · 预览版","User guide · Preview")]
 #v(10mm)
 #if d.cover != none { image(d.cover,width:100%,height:107mm,fit:"contain") } else {
   v(18mm)
@@ -30,6 +30,7 @@
 #v(1fr)
 #line(length:100%,stroke:2pt+blue)
 #strong[#tr("参考版","Reference edition") · #d.lang] #h(1fr) #d.date
+#linebreak()
 #small(tr("本资料不替代对应型号的安装说明和安全手册。","Not a substitute for model-specific installation and safety instructions."))
 #pagebreak()
 #set page(header:[#small[AFitBot  /  #d.name #h(1fr) #d.code] #v(2mm) #rule],footer:[#rule #v(2mm) #small[docs.afitbot.com #h(1fr) #context counter(page).display("1 / 1",both:true)]])
@@ -65,7 +66,9 @@
 #let body-leading = if en {1.18em} else {1.38em}
 #let depth = 1
 #for b in d.blocks {
-  if b.kind=="chapter" or b.kind=="article" {
+  if b.kind=="pagebreak" {
+    pagebreak(weak:true)
+  } else if b.kind=="chapter" or b.kind=="article" {
     depth = if b.kind=="chapter" {1} else {2}
     heading(level:depth,b.body)
   } else if b.kind=="section" or b.kind=="label" {
@@ -73,7 +76,8 @@
     heading(level:depth,b.body)
   }
   else if b.kind=="figure" {
-    figure(image(b.src,width:100%,height:69mm,fit:"contain"),caption:small(b.body))
+    let picture = if b.appScreen { image(b.src,width:98mm) } else { image(b.src,width:100%,height:69mm,fit:"contain") }
+    figure(picture,caption:small(b.body))
   } else if b.kind=="table" {
     let rows=b.rows
     let cols=rows.first().len()

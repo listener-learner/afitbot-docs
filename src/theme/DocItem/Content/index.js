@@ -20,7 +20,11 @@ function Tools({en,children}){
   },[]);
   useEffect(()=>{
     const images=[...root.current.querySelectorAll('.theme-doc-markdown img')].filter(img=>!img.closest('a,button,.af-video')&&!img.src.endsWith('.svg'));
-    setPhotos(images.map(img=>({src:img.currentSrc||img.src,alt:img.alt})));
+    setPhotos(images.map(img=>({
+      src:img.currentSrc||img.src,
+      alt:img.alt,
+      caption:img.closest('.af-app-shot')?.querySelector('figcaption')?.textContent,
+    })));
     const clean=images.map((img,i)=>{
       const show=()=>{setZoom(false);setIndex(i);dialog.current.showModal()};
       const key=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();show()}};
@@ -43,7 +47,7 @@ function Tools({en,children}){
     <dialog ref={dialog} className="af-lightbox" aria-label={t('图片预览','Image viewer')} onKeyDown={e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)}}>
       <div className="af-tools"><button onClick={()=>dialog.current.close()}>{t('关闭','Close')} ×</button><button onClick={()=>setZoom(!zoom)}>{zoom?t('适应屏幕','Fit'):'200%'}</button>
       {photos.length>1&&<><button onClick={()=>move(-1)} aria-label={t('上一张','Previous')}>←</button><span aria-live="polite">{index+1} / {photos.length}</span><button onClick={()=>move(1)} aria-label={t('下一张','Next')}>→</button></>}</div>
-      <div key={index} className="af-slide">{photos[index]&&<img {...photos[index]} className={zoom?'expanded':''} onClick={()=>setZoom(!zoom)}/>}</div><div>{photos[index]?.alt}</div>
+      <div key={index} className="af-slide">{photos[index]&&<img src={photos[index].src} alt={photos[index].alt} loading="lazy" className={zoom?'expanded':''} onClick={()=>setZoom(!zoom)}/>}</div><div>{photos[index]?.caption||photos[index]?.alt}</div>
     </dialog>
   </div>;
 }

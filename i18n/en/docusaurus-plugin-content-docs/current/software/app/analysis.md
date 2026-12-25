@@ -3,21 +3,36 @@ title: "App · Reviewing progress"
 sidebar_label: "Reviewing progress"
 ---
 
-Open **Profile → Activity** to see **Workout Data**, or tap the **Last 7 Days** row on Home. For the reps and weight in each set of a single session, open [Workout history](/docs/software/app/history#results).
+For reps and weight in a specific set, open [Workout history](/docs/software/app/history#results). To check your weekly training time or 30-day strength volume, open **Workout Data**.
 
 ## Review the last seven days
 
-**Overview** shows calories burned, course sessions, active time, training volume and total distance for the past seven days. Distance includes walking, cycling and swimming. Check the dates on the screen when comparing the totals with your calendar.
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The blue Activity card shows 780 kcal, 115 minutes and 2,400 kg](/img/afitbot/app/activity-en.webp)
+
+<figcaption><strong>1. Open Workout Data.</strong> Tap Profile → Activity. You can also tap the Last 7 Days row on Home.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The Overview chart plots calories burned from December 19 to 25](/img/afitbot/app/overview-en.webp)
+
+<figcaption><strong>2. Check the date range.</strong> The 780 kcal shown here covers seven days. Tap the 25th on the chart to see that day’s 190 kcal.</figcaption>
+</figure>
+</div>
+
+Scroll down to check course sessions, active time, training volume and total distance. Distance includes walking, cycling and swimming.
 
 ## Compare workout frequency and duration {/* #courses */}
 
-Open **Courses** within Workout Data, choose a time range and switch between **Sessions** and **Duration**. Tap a day or period in the chart to see its session count, time and calories burned.
+Open **Courses** within Workout Data, choose a time range and switch between **Sessions** and **Duration**. Tap a day or period in the chart to check session count, time and calories.
 
 <figure className="af-app-shot">
 
-![The Courses chart with Day and Duration selected for December 19–25](/img/afitbot/app/trends-en.webp)
+![The Courses chart has Day and Duration selected, with 30 minutes on December 25](/img/afitbot/app/trends-en.webp)
 
-<figcaption>With Duration selected, tap the December 25 bar to see that day’s 30 minutes of training.</figcaption>
+<figcaption><strong>Find a day’s training time.</strong> Select Day → Duration and tap the bar for December 25. It shows 30 minutes. Switch to Sessions to check the workout count.</figcaption>
 </figure>
 
 | Option | Period covered |
@@ -32,9 +47,22 @@ Select **Day** to check a course’s start time, duration and calories in **Cour
 
 ## Read your 30-day strength volume {/* #strength */}
 
-**Strength** shows total volume, today’s volume and daily average. Scroll to **Volume Trend** and **Recent Daily Volume**. Tap **Show More** for additional dates.
+<div className="af-app-steps">
+<figure className="af-app-shot">
 
-Only completed sets count toward volume. The daily average includes all 30 days, with zero for rest days. For example, 3,000 kg over 30 days averages 100 kg per day, even if you trained on only 10 of those days.
+![Strength shows 3,000 kg over 30 days, 320 kg today and a daily average of 100 kg](/img/afitbot/app/strength-en.webp)
+
+<figcaption><strong>1. Read the three numbers.</strong> Tap Strength. The large number is your 30-day total. Today’s volume and your daily average appear below.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Recent Daily Volume lists 320 kg on the 25th, zero on the 24th and Show More below](/img/afitbot/app/volumes-en.webp)
+
+<figcaption><strong>2. Check a specific day.</strong> Scroll past Volume Trend to Recent Daily Volume. Find the date or tap Show More for earlier days.</figcaption>
+</figure>
+</div>
+
+Only completed sets count. In the [squat example](/docs/software/app/history#results), set 1 was 20 kg × 10 reps and set 2 was 15 kg × 8 reps. Set 3 was skipped, giving a total of **320 kg**. A 30-day total of 3,000 kg averages 100 kg per day, including rest days.
 
 To compare the same exercise across two workouts, open **Exercise Details** in each result and check sets, reps and weight. Total barbell weight and weight per cable are on different scales.
 

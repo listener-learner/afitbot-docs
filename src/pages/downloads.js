@@ -28,7 +28,7 @@ export default function Downloads() {
   const storeImages = useBaseUrl('/img/afitbot/store/');
   const languages = en ? ['en', 'zh-CN'] : ['zh-CN', 'en'];
   const topics = {
-    App: t('图解扫码登录、课程排期、自定义配重与训练结果', 'Illustrated steps for sign-in, scheduling, custom weights and workout results'),
+    App: t('从第一次登录到排课、改期、自定义课程和查看训练结果', 'Step-by-step help with sign-in, scheduling, rescheduling, custom courses and workout results'),
     Smith: t('设备安装、安全检查、阻力调节与日常维护', 'Setup, safety checks, resistance controls and maintenance'),
     Vision: t('训练屏登录、摄像头取景、动作识别与训练报告', 'Display sign-in, camera setup, movement tracking and reports'),
   };
@@ -60,6 +60,7 @@ export default function Downloads() {
           <Link to="/docs/software/app/install">{t('安装与更新', 'Install and update')}</Link>
           <Link to="/docs/software/app/login">{t('首次登录', 'First sign-in')}</Link>
           <Link to="/docs/software/app/plan#schedule">{t('排课图解', 'Scheduling walkthrough')}</Link>
+          <Link to="/docs/software/app/history#results">{t('看懂训练结果', 'Read workout results')}</Link>
         </p>
       </section>
 
@@ -96,7 +97,7 @@ export default function Downloads() {
 
       <section aria-labelledby="equipment">
         <Heading as="h2" id="equipment">{t('训练屏与设备更新', 'Training display and equipment updates')}</Heading>
-        <p>{t('Smith 的 AI 训练屏预装 AFitBot Vision。请在训练屏上检查软件更新，Smith 固件按设备提示更新。', 'Smith’s AI training display comes with AFitBot Vision. Check for software updates on the display and follow the device prompts for Smith firmware.')}</p>
+        <p>{t('Smith 的智能训练屏预装 AFitBot Vision。请在训练屏上检查软件更新，Smith 固件按设备提示更新。', 'Smith’s smart training display comes with AFitBot Vision. Check for software updates on the display and follow the device prompts for Smith firmware.')}</p>
         <div className="af-download-help">
           <Link to="/docs/resources/releases#equipment">{t('查看版本与更新步骤', 'Check versions and update')}</Link>
           <Link to="/docs/support/smith#update">{t('升级失败', 'Update failed')}</Link>

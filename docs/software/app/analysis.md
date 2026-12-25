@@ -3,21 +3,36 @@ title: "App · 数据分析"
 sidebar_label: "数据分析"
 ---
 
-打开「我的」→「总运动」进入「运动数据」，也可以点首页的「近7天」统计栏。想看一节课里每组的次数和配重，请直接打开[训练记录](/docs/software/app/history#results)。
+想看一节课里每组的次数和配重，请打开[训练记录](/docs/software/app/history#results)。想知道这周练了多久、这个月完成多少力量训练，请打开「运动数据」。
 
 ## 总览看近 7 天
 
-「总览」显示近 7 天的消耗、课程训练次数、运动时长、运动容量和总里程。总里程汇总步行、骑行和游泳距离。先看页面上的起止日期，再和自己的训练日历核对。
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![「我的」顶部蓝色总运动卡片显示 780 千卡、115 分钟和 2400 千克](/img/afitbot/app/activity-zh.webp)
+
+<figcaption><strong>1. 打开运动数据。</strong>点「我的」→「总运动」。也可以从首页点「近7天」统计栏进入。</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![运动数据的总览页显示 12 月 19 日至 25 日的消耗曲线](/img/afitbot/app/overview-zh.webp)
+
+<figcaption><strong>2. 先看起止日期。</strong>示例中的 780 千卡是 7 天合计。点曲线上的 25 日，可看到当天消耗 190 千卡。</figcaption>
+</figure>
+</div>
+
+往下可查课程训练次数、运动时长、运动容量和总里程。总里程汇总步行、骑行和游泳距离。
 
 ## 课程看训练频率和时长 {/* #courses */}
 
-切换到「课程」，选择时间范围，再切换「次数」和「时长」。点图表中的某一天或某个时段，查看对应的训练次数、时长和消耗。
+在「运动数据」里点「课程」，选时间范围，再切换「次数」和「时长」。点图表中的某一天或某个时段，查看对应的训练次数、时长和消耗。
 
 <figure className="af-app-shot">
 
-![运动数据的课程页选中了日和时长，柱状图对应 12 月 19 日至 25 日](/img/afitbot/app/trends-zh.webp)
+![课程图表已选「日」和「时长」，25 日的柱子显示 30 分钟](/img/afitbot/app/trends-zh.webp)
 
-<figcaption>选「时长」后，点 12 月 25 日的柱子，可看到这一天练了 30 分钟。</figcaption>
+<figcaption><strong>查某一天练了多久。</strong>选「日」→「时长」，点 12 月 25 日的柱子。图中当天练了 30 分钟。切到「次数」可以查练了几次。</figcaption>
 </figure>
 
 | 选项 | 统计范围 |
@@ -32,9 +47,22 @@ sidebar_label: "数据分析"
 
 ## 力量看近 30 天的训练容量 {/* #strength */}
 
-「力量」显示累计容量、今日容量和平均每日容量。往下看「容量趋势」和「最近每日容量」，点「查看更多」展开更多日期。
+<div className="af-app-steps">
+<figure className="af-app-shot">
 
-容量只统计已完成的训练组。日均值按 30 天计算，休息日也按 0 计入。例如近 30 天累计 3,000 kg，日均就是 100 kg，即使这段时间只练了 10 天。
+![力量页显示近 30 天累计容量 3000 千克、今日 320 千克、日均 100 千克](/img/afitbot/app/strength-zh.webp)
+
+<figcaption><strong>1. 区分三个数。</strong>点「力量」。大号数字是近 30 天累计容量，下面分别是今天的容量和 30 天的日均值。</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![最近每日容量中，25 日为 320 千克，24 日为零，下方有查看更多](/img/afitbot/app/volumes-zh.webp)
+
+<figcaption><strong>2. 按天核对。</strong>往下滑过「容量趋势」，在「最近每日容量」找日期。点「查看更多」展开更多天。</figcaption>
+</figure>
+</div>
+
+只统计完成的训练组。以[训练结果中的深蹲](/docs/software/app/history#results)为例，第 1 组 20 kg × 10 次，第 2 组 15 kg × 8 次，跳过第 3 组，合计 **320 kg**。近 30 天累计 3,000 kg，日均就是 100 kg，休息日也算在这 30 天里。
 
 想比较同一动作的两次表现，请分别打开两次训练的「动作完成明细」，核对组数、次数和重量。杠铃总重和绳索单边重量不能直接比较。
 

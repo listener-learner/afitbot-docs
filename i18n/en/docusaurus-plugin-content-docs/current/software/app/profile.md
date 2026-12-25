@@ -3,12 +3,43 @@ title: "App · Personal profile"
 sidebar_label: "Personal profile"
 ---
 
-Open **Profile** and tap the top row with your photo and nickname to open **Registration Info**. On a shared phone, check the nickname and email address before making changes.
+On a shared phone, check the nickname and email before editing. Here’s how to change the nickname from Alex to Alex L.
 
 ## Update your photo and details
 
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The top row in Profile shows Alex beside the avatar](/img/afitbot/app/account-entry-en.webp)
+
+<figcaption><strong>1. Open your profile.</strong> Tap Profile at the bottom, then tap the top row with your photo or nickname.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The Nickname row below Select Avatar shows Alex](/img/afitbot/app/account-info-en.webp)
+
+<figcaption><strong>2. Find your nickname.</strong> In Registration Info, tap the Nickname row.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![Alex L in the Edit Nickname dialog above Confirm](/img/afitbot/app/nickname-en.webp)
+
+<figcaption><strong>3. Enter the new name.</strong> Use up to 20 characters and tap Confirm. The name cannot be empty or contain only spaces.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The nickname beside the photo in Profile now reads Alex L](/img/afitbot/app/nickname-saved-en.webp)
+
+<figcaption><strong>4. Check your change.</strong> After Updated Successfully, return to Profile and check the name beside your photo.</figcaption>
+</figure>
+</div>
+
+You can also change these details in Registration Info.
+
 - Tap **Select Avatar**, then **Camera** or **Choose from Photos**. Allow access when prompted and select one photo.
-- Tap **Nickname**, enter up to 20 characters and tap **Confirm**. The name cannot be empty or contain only spaces.
 - Tap **Gender** or **Birthday**, select the new value and confirm.
 - Tap **Height** or **Weight**, slide the scale to the correct value in centimeters or kilograms and tap **Confirm**.
 
@@ -16,16 +47,22 @@ The app saves each change separately. After **Updated Successfully**, check the 
 
 ## View or hide health information {/* #report */}
 
-In **Profile**, tap the eye on **Health Data** to show or hide weight and body fat percentage. This only changes what the card displays. Your saved data stays in place.
-
+<div className="af-app-steps">
 <figure className="af-app-shot">
 
-![A crossed-out eye and asterisks on the Health Data card](/img/afitbot/app/profile-en.webp)
+![The crossed-out eye and asterisks on the Health Data card](/img/afitbot/app/profile-en.webp)
 
-<figcaption>The values are hidden here. Tap the eye to show them again.</figcaption>
+<figcaption><strong>Show or hide values.</strong> Tap the eye in Profile to toggle the display. Your saved data stays in place.</figcaption>
 </figure>
+<figure className="af-app-shot">
 
-Tap elsewhere on the card to open **Fitness Assessment**. Review body fat range, BMI and basal metabolism. Tap an information icon for an explanation. If you have no report, tap **Start Assessment** and follow the prompts. Tap **Back to My Profile** when finished.
+![Start Assessment lets you create your first report](/img/afitbot/app/assessment-en.webp)
+
+<figcaption><strong>Open your report.</strong> Tap anywhere else on Health Data. If you don’t have a report, tap Start Assessment and follow the prompts.</figcaption>
+</figure>
+</div>
+
+In **Fitness Assessment**, review your body fat range, BMI and basal metabolism. Tap an information icon for an explanation. Tap **Back to My Profile** when finished.
 
 ## Check your membership {/* #membership */}
 

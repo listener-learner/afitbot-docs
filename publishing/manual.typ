@@ -63,9 +63,16 @@
   [#metadata(entries) <indexdata>]
 }
 #pagebreak(weak:true)
-#let body-leading = if en {1.18em} else {1.38em}
+#let body-leading = if d.name=="App" {0.82em} else if en {1.18em} else {1.38em}
+#let app-shot(item) = block(width:100%,breakable:false)[
+  #set par(leading:0.55em,spacing:2mm)
+  #set text(size:10pt)
+  #image(item.src,width:100%)
+
+  #text(weight:"bold",fill:blue,item.lead)#item.body.slice(item.lead.len())
+]
 #let depth = 1
-#for b in d.blocks {
+#for (i,b) in d.blocks.enumerate() {
   if b.kind=="pagebreak" {
     pagebreak(weak:true)
   } else if b.kind=="chapter" or b.kind=="article" {
@@ -74,10 +81,13 @@
   } else if b.kind=="section" or b.kind=="label" {
     depth = if d.grouped {3} else if b.kind=="section" or b.atRoot {2} else {3}
     heading(level:depth,b.body)
-  }
-  else if b.kind=="figure" {
-    let picture = if b.appScreen { image(b.src,width:98mm) } else { image(b.src,width:100%,height:69mm,fit:"contain") }
-    figure(picture,caption:small(b.body))
+  } else if b.kind=="steps" {
+    block(width:100%,breakable:false,above:9pt,below:12pt,
+      grid(columns:(1fr,1fr),column-gutter:6mm,..b.items.map(app-shot)))
+  } else if b.kind=="figure" and b.appScreen {
+    align(center,block(width:94mm,align(left,app-shot(b))))
+  } else if b.kind=="figure" {
+    figure(image(b.src,width:100%,height:69mm,fit:"contain"),caption:small(b.body))
   } else if b.kind=="table" {
     let rows=b.rows
     let cols=rows.first().len()
@@ -91,7 +101,8 @@
     grid(columns:(28mm,1fr),gutter:6mm,image(b.src,width:28mm),link(b.url,b.body))
   } else {
     // Local paragraph settings prevent headings and tables from inheriting body leading.
-    block(width:100%,inset:(left:indent(depth) + 4mm),above:9pt,below:12pt)[
+    let introduces-steps = d.blocks.at(i+1,default:(kind:"")).kind=="steps"
+    block(width:100%,sticky:introduces-steps,inset:(left:indent(depth) + 4mm),above:9pt,below:12pt)[
       #set par(leading:body-leading,spacing:1.25em)
       #h(2em, weak:false)#for part in b.at("parts",default:((text:b.body),)) {
         if "url" in part {link(part.url,text(fill:blue,part.text))} else {part.text}

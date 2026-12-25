@@ -3,61 +3,267 @@ title: "App · Training plans"
 sidebar_label: "Training plans"
 ---
 
-For one workout, add a course to your schedule. For a weekly routine, join a program or create a personalized plan from Home. To choose the exercises and sets yourself, build a custom course first.
+Start by scheduling one workout for tomorrow. If you want a reminder on your phone, [set up calendar reminders](/docs/software/app/settings#reminders) first.
 
-For phone calendar reminders, [set them up](/docs/software/app/settings#reminders) before scheduling.
+Already have a workout scheduled? Jump to [rescheduling](#reschedule), [joining a program](#join-plan), [creating a personalized plan](#personal-plan), [building a custom course](#custom-course) or [checking progress](#progress).
 
 ## Schedule one course {/* #schedule */}
 
-1. Open **Courses** and filter by equipment or search by name. Check the duration, difficulty, equipment and exercises in the course details.
-2. Tap **Add to Schedule**. Under **Add to Your Workout Calendar**, select one or more dates from today onward. Today is selected by default for a new booking. To book only tomorrow, tap today to clear it, then select tomorrow.
-3. Tap **Confirm** and check the date in **Home → Training Calendar**.
+Suppose today is December 24 and you want to train just once, tomorrow. The example uses Lower Body Basics. Choose any course that works for you.
 
-To **move just one session**, open the course and tap **Added to Schedule**. To move tomorrow’s workout to the following day, clear tomorrow, select the new date and leave the other dates selected. Tap **Confirm** and check both dates on Home. If you added a phone calendar reminder, check the old event there too.
-
+<div className="af-app-steps">
 <figure className="af-app-shot">
 
-![A dot remains below the 26th. Filled circles mark the 27th and 28th.](/img/afitbot/app/schedule-en.webp)
+![The Courses tab in Explore Training with the Lower Body Basics card highlighted](/img/afitbot/app/select-course-en.webp)
 
-<figcaption>Dots mark existing bookings. Filled circles show your selection. Tap Confirm to move the workout from the 26th to the 27th and keep the one on the 28th.</figcaption>
+<figcaption><strong>1. Pick a course.</strong> Tap Courses at the bottom and open a course card. You can also search by name at the top.</figcaption>
 </figure>
+<figure className="af-app-shot">
 
-Confirming **Delete All** removes every scheduled occurrence of this course.
+![Course details show a 30-minute workout, equipment and the Add to Schedule button](/img/afitbot/app/course-detail-en.webp)
+
+<figcaption><strong>2. Open the calendar.</strong> Check the level, duration, equipment and exercises. Tap Add to Schedule.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![A filled circle marks Today in the workout calendar](/img/afitbot/app/default-date-en.webp)
+
+<figcaption><strong>3. Clear today.</strong> The first time you schedule a course, Today is selected. Tap Today to remove the filled circle.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Only December 25 has a filled circle and Confirm is highlighted](/img/afitbot/app/select-date-en.webp)
+
+<figcaption><strong>4. Select tomorrow.</strong> Tap the 25th. Check that it’s the only date with a filled circle, then tap Confirm.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The message Added to Schedule Successfully appears near the bottom](/img/afitbot/app/added-en.webp)
+
+<figcaption><strong>5. Check the message.</strong> When you see Added to Schedule Successfully, return to Home. You only need to add it once.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The 25th is selected in Training Calendar with Lower Body Basics under Single workout](/img/afitbot/app/scheduled-en.webp)
+
+<figcaption><strong>6. Verify the booking.</strong> On Home, tap the 25th in Training Calendar. Check the course name below the date. In this example it appears under Single workout.</figcaption>
+</figure>
+</div>
+
+You can select multiple dates starting today. Each filled circle schedules one session. On the day, follow the [steps to start on your smart training display](/docs/software/app/devices#start).
+
+If the workout appears in AFitBot but you don’t get an alert, [check calendar access and the reminder time](/docs/software/app/settings#reminders).
+
+## Move a workout to another day {/* #reschedule */}
+
+To move the session on the 25th to the 26th, **leave any other dates selected**. Confirming Delete All removes every scheduled occurrence of this course.
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The course details now have an Added to Schedule button](/img/afitbot/app/edit-schedule-en.webp)
+
+<figcaption><strong>1. Reopen the calendar.</strong> On Home, tap the 25th, open the course and tap Added to Schedule.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The 25th has a small dot below it, and the 26th has a filled circle](/img/afitbot/app/schedule-en.webp)
+
+<figcaption><strong>2. Change the date.</strong> Tap the 25th to clear it, then tap the 26th. The dot marks the old booking. The filled circle shows your new selection. Tap Confirm.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The 25th shows recommendations only, with a dot below the 26th](/img/afitbot/app/cleared-en.webp)
+
+<figcaption><strong>3. Check the old date.</strong> On Home, tap the 25th. Your booking should be gone. Recommended courses are suggestions.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Lower Body Basics appears under Single workout on the 26th](/img/afitbot/app/rescheduled-en.webp)
+
+<figcaption><strong>4. Check the new date.</strong> Tap the 26th and check the course name. If you synced to your phone calendar, check the new date there too. Remove any old reminder for this course on the 25th.</figcaption>
+</figure>
+</div>
 
 ## Join a program {/* #join-plan */}
 
-1. Go to **Courses → Programs** and select a program that fits your goal. Review its length, training days per week and **Schedule Preview**.
-2. Tap **Join Program**. In **Plan Settings**, choose the seven-day window starting today or tomorrow. Select your workout dates. The earliest selected date is your first training day.
-3. Match the required number of days, then tap **Enter Program**. For example, to move Wednesday’s workout to Thursday in a three-day program, clear Wednesday and select Thursday so three days remain selected.
+Choose a program for a weekly routine. This example uses Strength Basics, a four-week program with three workouts per week.
 
-Some courses and programs require membership. If you already have access but see a membership prompt, [check your membership](/docs/software/app/profile#membership).
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The Programs tab and Strength Basics card in Explore Training](/img/afitbot/app/choose-plan-en.webp)
+
+<figcaption><strong>1. Find a program.</strong> Go to Courses → Programs and open a program that fits your goal.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Four weeks, three days per week, Week 1 preview and Join Program](/img/afitbot/app/join-plan-en.webp)
+
+<figcaption><strong>2. Preview the week.</strong> Expand Week 1 under Schedule Preview. Check the workouts and rest days, then tap Join Program.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The seven-day window starts on the 25th, with the 25th, 27th and 29th selected](/img/afitbot/app/plan-days-en.webp)
+
+<figcaption><strong>3. Choose training days.</strong> Start the seven-day window today or tomorrow. Pick three dates. The earliest date you select is your first workout.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The 25th, 28th and 29th are selected above Enter Program](/img/afitbot/app/plan-change-en.webp)
+
+<figcaption><strong>4. Adjust and join.</strong> Busy on the 27th? Clear it and select the 28th. Check that three dates are still selected and tap Enter Program.</figcaption>
+</figure>
+</div>
+
+If you can’t continue, check the required number of training days against the dates you selected. Some courses and programs require membership. If you already have access but see a prompt, [check your membership](/docs/software/app/profile#membership).
 
 ## Create a personalized plan {/* #personal-plan */}
 
-If you already have an active plan, tap its card on Home to check your progress. Otherwise, tap **Create Personalized Workout Plan** in the Training Calendar area. Follow the prompts for your goals, measurements, experience, available equipment and physical condition. Choose your session length and weekly training days.
+Creating a plan from Home requires membership. The app opens the membership page if you don’t have an active membership. Already have a personalized plan? Tap its card on Home to see the schedule.
 
-After selecting your training days, tap **Generate Workout Plan**. Generating a plan from Home requires membership. If you don’t have an active membership, the app opens the membership page. If prompted, review the AI service notice and decide whether to give consent. When the goal forecast appears, tap **Generate Your Program** to finish. Once the program is added, tap its card on Home to see your schedule and progress.
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![Create Personalized Workout Plan appears just below the Training Calendar heading](/img/afitbot/app/personal-entry-en.webp)
+
+<figcaption><strong>1. Start on Home.</strong> Find Training Calendar and tap Create Personalized Workout Plan above the dates.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Body shaping is selected above the Next button](/img/afitbot/app/goal-en.webp)
+
+<figcaption><strong>2. Choose a goal.</strong> Select your goal and tap Next. Follow the prompts for your measurements and training experience.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![A check mark identifies the selected Smith machine](/img/afitbot/app/equipment-en.webp)
+
+<figcaption><strong>3. Choose equipment.</strong> Select what you have available, then enter your physical condition and preferred session length.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Monday, Wednesday and Friday are selected above Generate Workout Plan](/img/afitbot/app/weekly-en.webp)
+
+<figcaption><strong>4. Choose your days.</strong> Tap the days you can train. The dark buttons show Monday, Wednesday and Friday here. Tap Generate Workout Plan.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The goal forecast screen has a Generate Your Program button](/img/afitbot/app/generate-en.webp)
+
+<figcaption><strong>5. Finish generating.</strong> Review the goal forecast, then tap Generate Your Program.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![My Toning Plan above Training Calendar shows 0 of 12 sessions complete](/img/afitbot/app/personal-card-en.webp)
+
+<figcaption><strong>6. Find the new plan.</strong> Once the app creates your plan, tap its card above Training Calendar on Home to check the schedule and progress.</figcaption>
+</figure>
+</div>
+
+If you see an AI service prompt, review [Smart Fitness Services](/docs/software/app/privacy#permissions) before deciding whether to give consent.
 
 ## Build your own course {/* #custom-course */}
 
-1. Go to **Courses → Custom** and tap the plus sign. If the list is empty, you can also tap **Create Course**. Enter a title of up to 10 characters.
-2. Tap **Add Movement** under **Warm-up**, **Main Workout** or **Cool-down**. Select and add at least one exercise.
-3. To reorder exercises within the same section, hold the move icon on the right of an exercise and drag it up or down.
-4. Tap an exercise to expand its sets. For timed exercises, enter seconds. For Smith exercises, choose the resistance mode, then enter weight and reps. Set rest to 20–360 seconds per set. Tap **New Set** to add up to 10 sets per exercise.
-5. Enter the total barbell weight or the cable weight per side. For a 20 kg barbell load, enter 20 under **Total (kg)**. For two cables at 5 kg each, enter 5 under **Per side (kg)**.
-6. Tap **Save Course**. To schedule it, open the saved course from the Custom list and tap [Add to Schedule](#schedule).
+This example adds a Smith squat and a cable curl to Main Workout and saves the course as My Lifts. The weights and reps illustrate how to fill in the fields.
 
+<div className="af-app-steps">
 <figure className="af-app-shot">
 
-![Two exercise rows showing 20 under Total (kg) and 5 under Per side (kg)](/img/afitbot/app/weights-en.webp)
+![The Custom tab, Create Course button and plus sign at the bottom right](/img/afitbot/app/custom-entry-en.webp)
 
-<figcaption>The top row shows a 20 kg barbell load. For cables at 5 kg per side, enter 5 as shown below.</figcaption>
+<figcaption><strong>1. Create a course.</strong> Open Courses → Custom and tap the plus sign at the bottom right. If the list is empty, you can also tap Create Course.</figcaption>
 </figure>
+<figure className="af-app-shot">
 
-If the app flags a set when saving, open the exercise and check that set. Weight, reps or duration must be greater than zero. Check that the rest time is within the allowed range.
+![My Lifts in the title field and Add Movement under Main Workout](/img/afitbot/app/custom-name-en.webp)
+
+<figcaption><strong>2. Choose a section.</strong> Enter a title of up to 10 characters. Tap Add Movement under Main Workout. Warm-up and Cool-down have their own buttons.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![Smith Squat and Cable Curl are checked and the Add button shows two selections](/img/afitbot/app/choose-moves-en.webp)
+
+<figcaption><strong>3. Select exercises.</strong> Choose at least one movement. Here we’ve picked two. Tap Add (2 selected).</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The Smith Squat card and its three-line handle on the right](/img/afitbot/app/move-order-en.webp)
+
+<figcaption><strong>4. Set the order.</strong> Hold the three lines on the right and drag up or down within a section. Tap the exercise card to expand its sets.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![The first set shows 20 kilograms, 10 reps and 90 seconds of rest above New Set](/img/afitbot/app/sets-en.webp)
+
+<figcaption><strong>5. Enter each set.</strong> Choose a load mode and enter weight, reps and rest in seconds. For timed movements, enter seconds. Tap New Set for another set.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![The barbell row shows 20 under Total and the cable row shows 5 under Per side](/img/afitbot/app/weights-en.webp)
+
+<figcaption><strong>6. Check the units.</strong> For a 20 kg barbell load, enter 20. For cables at 5 kg each, enter 5 under Per side. Keep the two sides separate.</figcaption>
+</figure>
+</div>
+
+<div className="af-app-steps">
+<figure className="af-app-shot">
+
+![Save Course at the bottom of the course editor](/img/afitbot/app/save-course-en.webp)
+
+<figcaption><strong>7. Save the course.</strong> Review the exercises and tap Save Course. If a set is flagged, open the exercise and check that set number.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![My Lifts appears in Custom with two movements](/img/afitbot/app/custom-saved-en.webp)
+
+<figcaption><strong>8. Find your course.</strong> Check the name and movement count in Custom. To choose a date, open the saved course and tap Add to Schedule.</figcaption>
+</figure>
+</div>
+
+Each exercise allows up to **10 sets** with **20–360 seconds** of rest per set. Weight, reps or duration must be greater than zero. After saving, [schedule the course](#schedule) to put it on your training calendar.
 
 ## Review progress or leave a program {/* #progress */}
 
-Go to **Profile → My Programs** and switch between **Ongoing** and **Completed**. Open a program and expand a week to see its courses, rest days and progress. Use [Exercise Details](/docs/software/app/history#results) for individual sets.
+<div className="af-app-steps">
+<figure className="af-app-shot">
 
-> Before confirming an exit using the icon at the top right of an ongoing program, read the warning. Leaving also deletes completed courses in that program.
+![My Programs below Training Records in Profile](/img/afitbot/app/plan-entry-en.webp)
+
+<figcaption><strong>1. Find the program.</strong> Go to Profile → My Programs and choose Ongoing or Completed.</figcaption>
+</figure>
+<figure className="af-app-shot">
+
+![Strength Basics in Ongoing shows 3 of 12 sessions and 25 percent progress](/img/afitbot/app/progress-en.webp)
+
+<figcaption><strong>2. Check progress.</strong> 3 / 12 means you’ve completed three of twelve sessions. Open the program and expand a week to see workouts and rest days.</figcaption>
+</figure>
+</div>
+
+For individual sets, see [Exercise Details](/docs/software/app/history#results).
+
+> To leave an ongoing program, tap the exit icon at the top right of its details and read the warning. Confirming also deletes completed courses in that program.

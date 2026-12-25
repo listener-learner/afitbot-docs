@@ -3,14 +3,22 @@ title: "Release notes"
 description: "Review AFitBot mobile releases by platform and learn how to check for Vision and Smith updates."
 ---
 
-On your phone, open **Profile → Settings** and check **App Version**. Use the release notes for your platform. iOS and Android have separate version numbers. To install or update the app, go to [Apps and manuals](/downloads#app).
+Check the version on your phone, then find it under your platform below. iOS and Android have separate version numbers. To install or update the app, go to [Apps and manuals](/downloads#app).
 
+<div className="af-app-steps">
 <figure className="af-app-shot">
 
-![The App Version row in Settings shows 1.2.8](/img/afitbot/app/version-en.webp)
+![Settings with a gear icon near the bottom of Profile](/img/afitbot/app/settings-entry-en.webp)
 
-<figcaption>This phone has Android app version 1.2.8. Look for that release under Android below.</figcaption>
+<figcaption><strong>1. Open Settings.</strong> Tap Profile at the bottom and scroll down to Settings, next to the gear icon.</figcaption>
 </figure>
+<figure className="af-app-shot">
+
+![The App Version row in Settings shows 1.2.8 on the right](/img/afitbot/app/version-en.webp)
+
+<figcaption><strong>2. Read the version.</strong> Look to the right of App Version. The Android phone in this example has version 1.2.8.</figcaption>
+</figure>
+</div>
 
 ## Mobile app {/* #app */}
 
@@ -55,6 +63,6 @@ If an update fails, keep the model, current version and error message handy and 
 
 ## Manual revisions {/* #manuals */}
 
-On 2026-12-25, the English and Chinese editions of the [AFitBot App guide](/docs/software/app) added screenshots and instructions for QR sign-in, scheduling, custom weights, workout results and reminders.
+On 2026-12-25, the English and Chinese editions of the [AFitBot App guide](/docs/software/app) added step-by-step illustrations for signing in, scheduling, moving a workout and checking each set. The guides also cover custom courses, reminders and account settings.
 
 The preview numbers and dates in the [manuals list](/downloads#manuals) identify document revisions. When checking for a software update, use the version shown on your phone or training display.

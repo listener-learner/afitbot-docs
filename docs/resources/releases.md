@@ -3,14 +3,22 @@ title: "版本更新记录"
 description: "按平台查看 AFitBot 手机 App 的版本和更新内容，了解 Vision 训练屏与 Smith 固件的更新方法。"
 ---
 
-在手机「我的」→「设置」中查看「APP版本」，再按手机系统查找对应记录。iOS 和 Android 的版本号各自独立。要安装或更新，请前往[软件与手册](/downloads#app)。
+先在手机上查版本号，再到对应系统下找同一版本。iOS 和 Android 的版本号各自独立。要安装或更新，请前往[软件与手册](/downloads#app)。
 
+<div className="af-app-steps">
 <figure className="af-app-shot">
 
-![设置页中 APP 版本一栏右侧显示 1.2.8](/img/afitbot/app/version-zh.webp)
+![「我的」页面右下方的「设置」入口](/img/afitbot/app/settings-entry-zh.webp)
 
-<figcaption>图中手机安装的是 Android 1.2.8，可直接查看下方同版本的更新内容。</figcaption>
+<figcaption><strong>1. 打开设置。</strong>点底部「我的」，向下找到带齿轮图标的「设置」。</figcaption>
 </figure>
+<figure className="af-app-shot">
+
+![设置列表中「APP版本」右侧为 1.2.8](/img/afitbot/app/version-zh.webp)
+
+<figcaption><strong>2. 读版本号。</strong>看「APP版本」右侧的数字。图中这部 Android 手机安装的是 1.2.8。</figcaption>
+</figure>
+</div>
 
 ## 手机 App {/* #app */}
 
@@ -55,6 +63,6 @@ description: "按平台查看 AFitBot 手机 App 的版本和更新内容，了�
 
 ## 手册修订 {/* #manuals */}
 
-2026-12-25 更新了中英文 [AFitBot App 使用指南](/docs/software/app)，为扫码登录、课程排期、自定义配重、训练结果和提醒设置等操作补充了截图和说明。
+2026-12-25 更新了中英文 [AFitBot App 使用指南](/docs/software/app)，补充了从第一次登录、排课和改期到训练后查看每组结果的分步图解，另附自定义课程、提醒和账号设置示例。
 
 [手册列表](/downloads#manuals)中的预览版号和日期用于识别文档修订。检查软件更新时，请使用手机或训练屏上显示的版本号。

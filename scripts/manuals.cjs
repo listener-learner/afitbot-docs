@@ -31,17 +31,31 @@ function article(file){
   root.children().each((_,node)=>{
     const el=$(node), body=clean(el.text());
     if(el.is('header,h1'))return;
-    const appScreen=el.is('figure.af-app-shot');
+    const steps=el.is('.af-app-steps');
+    const appScreen=steps||el.is('figure.af-app-shot');
+    const figures=[];
     el.find('img').add(el.filter('img')).each((_,img)=>{
       const src=$(img).attr('src');
       if(!src)return;
-      const url=new URL(src,$('link[rel=canonical]').attr('href'));
-      if(url.origin!=='https://docs.afitbot.com')return;
-      const source=path.resolve(build,'.'+decodeURIComponent(url.pathname));
-      if(!source.startsWith(build+path.sep))throw Error('Invalid image path: '+src);
-      const caption=appScreen?clean(el.find('figcaption').text()):'';
-      blocks.push({kind:'figure',source,appScreen,body:caption||$(img).attr('alt')||title});
+      let source;
+      if(appScreen&&src.startsWith('data:image/webp;base64,')){
+        // Docusaurus inlines small screenshots instead of emitting a file.
+        source=Buffer.from(src.split(',')[1],'base64');
+      }else{
+        const url=new URL(src,$('link[rel=canonical]').attr('href'));
+        if(url.origin!=='https://docs.afitbot.com')return;
+        source=path.resolve(build,'.'+decodeURIComponent(url.pathname));
+        if(!source.startsWith(build+path.sep))throw Error('Invalid image path: '+src);
+      }
+      const caption=$(img).closest('figure.af-app-shot').find('figcaption');
+      const lead=clean(caption.children('strong').first().text());
+      figures.push({kind:'figure',source,appScreen,lead,body:clean(caption.text())||$(img).attr('alt')||title});
     });
+    if(appScreen&&figures.length!==(steps?2:1)){
+      throw Error('Incomplete illustrated steps: '+file);
+    }
+    if(steps)blocks.push({kind:'steps',items:figures});
+    else blocks.push(...figures);
     if(appScreen||!body)return;
     if(el.is('h2'))blocks.push({kind:'section',body});
     else if(el.is('h3,h4'))blocks.push({kind:'label',atRoot:false,body});
@@ -78,7 +92,8 @@ async function guide(name,lang,fontBlobs){
     blocks.push(...spec.appendix.flatMap(page));
   }
   let imageCount=0;
-  for(const block of blocks.filter(b=>b.kind==='figure')){
+  const figures=blocks.flatMap(b=>b.kind==='steps'?b.items:[b]).filter(b=>b.kind==='figure');
+  for(const block of figures){
     block.src=`figure-${++imageCount}.png`;
     write(block.src,await sharp(block.source).rotate().resize({width:1400,withoutEnlargement:true}).png().toBuffer());
     delete block.source;

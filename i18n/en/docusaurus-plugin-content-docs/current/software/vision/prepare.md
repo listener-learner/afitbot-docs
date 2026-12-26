@@ -9,16 +9,13 @@ Read the [safety requirements](/docs/smith/safety) before every session. Clear t
 
 On the course detail or between-set preparation screen, check these items in order:
 
+![Course detail and workout schedule](/img/afitbot/vision/vision-ui-course-detail.webp)
+
 1. **Confirm profile & targets**: Verify the active account, exercise sequence, total sets, and target reps or duration.
 2. **Verify attachments & pin positions**: Match the on-screen **accessory guidance** (Smith bar, single/dual handles, straight bar, rope, bench, etc.) and **height/position diagram**, ensuring clips and locks are secured.
 3. **Check load & resistance mode**: Review the default weight and [resistance mode](/docs/smith/resistance) (Standard, Concentric, Eccentric, Fluid, Elastic), and adjust to a comfortable starting weight if needed.
 
-## Preparation countdown & starting position
-
-Once you start, the screen runs a short **preparation countdown** while locking onto you:
-
-- **Hold your spot during countdown**: Stand in view so the skeleton stabilizes before the first rep.
-- **Get into starting position before GO (equipment exercises)**: For Smith bar or high/low cable movements, grip the bar or draw the cable to your **working start position** before GO begins. This prevents the initial unrack or pre-pull distance from interfering with your first automatic rep count.
+![Rest countdown and barbell height guide](/img/afitbot/vision/vision-ui-rest-en.webp)
 
 ## In-session controls
 

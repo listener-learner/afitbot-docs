@@ -7,7 +7,7 @@ After signing in, the home screen gives you direct access to today's plan, quick
 
 ## Main areas on the home screen
 
-![AFitBot Vision home screen](/img/afitbot/vision/vision-ui-home.webp)
+![AFitBot Vision home screen](/img/afitbot/vision/vision-ui-home-en.webp)
 
 - **Top status bar**: Active user avatar and membership badge, Smith device connection indicator, Wi-Fi status, and **Settings**.
 - **Today's plan & recommendations**: Scheduled workouts, goal progress, recommended courses, and recent muscle-group feedback.

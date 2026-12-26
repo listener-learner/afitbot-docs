@@ -14,18 +14,19 @@ AFitBot Vision supports structured guided programs, open-ended free training, cu
 | Custom Workouts | Personalized programming | Pick exercises from the library and set your own sets, reps/duration, and rest times. |
 | Offline Courses | Unstable or disconnected networks | Download courses in advance (marked **Downloaded** on cards) and train without an active internet connection. |
 
-![Training Hub with courses and exercises](/img/afitbot/vision/vision-ui-all-courses.webp)
+![All Workouts list](/img/afitbot/vision/vision-ui-all-courses.webp)
 
 ## Browsing the Exercise Library
 
-Filter and search the **Exercise Library** by **Bodyweight**, **Barbell**, or **Cable**. Tap any exercise to preview the demonstration video, target muscles, and form points.
+Filter and search the **Exercise Library** by **Bodyweight**, **Barbell**, or **Cable**. Tap any exercise to preview the demonstration video, key form details, execution cues, and breathing tips.
 
-## Demonstrations vs. AI recognition support
+![Exercise details and form cues](/img/afitbot/vision/vision-ui-action-detail.webp)
 
-The library includes both **rep-counted** and **timed** exercises, and watching a demonstration does not mean every exercise uses the same counting path:
+## Rep-counted vs. timed exercises
 
-- **AI-supported exercises**: With AI movement recognition enabled, Vision runs real-time pose tracking, automatic counting, and form cues.
-- **Equipment exercises without visual rules**: Vision keeps the split-screen view and live skeleton preview active while counting accurately via the Smith motors—no manual mode switching needed.
-- **Timed exercises** (such as planks or stretches): Complete by following the countdown timer rather than rep counts.
+The library includes both **rep-counted** and **timed** exercises:
 
-See [Movement recognition](/docs/software/vision/tracking) to understand how locking and counting work together.
+- **Rep-counted exercises**: Follow the target sets and reps while Vision tracks completed reps automatically;
+- **Timed exercises** (such as holds, warm-ups, and stretches): Follow the countdown timer to complete the set.
+
+See [Movement recognition](/docs/software/vision/tracking) for on-screen tracking prompts and Face-Verified Tracking settings.

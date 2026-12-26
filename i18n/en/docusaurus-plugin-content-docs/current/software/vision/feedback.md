@@ -11,7 +11,7 @@ During training, AFitBot Vision displays exercise demonstrations, live skeleton 
 
 - **Top bar & view switcher**: Shows current exercise progress and lets you switch between **Self**, **Split**, and **Tutorial** views.
 - **Live video & skeleton overlay**: Tracks key joints and overlays your live skeleton in real time so you can inspect posture at a glance.
-- **Form correction card & voice cues**: Highlights key form adjustments on screen and via voice prompts, giving positive `GOOD` feedback on clean reps.
+- **Form correction card & voice cues**: Highlights key form adjustments on screen and via voice prompts, giving positive encouragement on clean reps.
 - **Power & range-of-motion charts**: Displays left/right **Exercise Power (W)**, average power, and **Range of Motion** curves on equipment exercises to help spot side-to-side imbalances.
 - **Bottom load & set controls**: Shows live weight, resistance mode, finger-ring status, current set and rep/countdown progress, plus pause and skip controls.
 
@@ -26,7 +26,7 @@ Common cue categories (depending on the exercise) include:
 Best practices:
 
 1. **Adjust one cue at a time**: Check the demonstration first, then refine one detail at a time rather than making abrupt posture changes under load.
-2. **Built-in pacing**: Debounce and repeat cooldowns prevent repetitive voice spam; cues clear automatically once your form improves.
+2. **Cues clear automatically**: Once your form improves, the prompt disappears automatically so you can stay in rhythm.
 3. **Safety first**: **Never force extra range of motion just to register a rep.** Absence of a cue does not guarantee injury-free form—stop immediately if you feel pain or instability.
 
 ## Rest screen & next-set preview

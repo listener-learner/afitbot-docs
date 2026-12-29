@@ -1,6 +1,11 @@
 .af-tools,.af-file{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:flex-end;font-size:14px;margin:12px 0 20px}
 .af-tools button,.af-file a{background:var(--af-card);border:1px solid var(--af-divider);border-radius:8px;padding:8px 12px;cursor:pointer;color:var(--af-link);font:inherit}
 .af-tools button:hover,.af-file a:hover{border-color:currentColor}
+.af-reader>.af-tools,.af-manual-meta{box-sizing:border-box;max-width:780px;margin-left:auto;margin-right:auto}
+.af-manual-meta{margin-top:0;margin-bottom:8px;padding-bottom:14px;border-bottom:1px solid var(--af-divider);line-height:1.5}
+.af-manual-meta strong{display:block;margin-bottom:4px}
+.af-manual-meta small{color:var(--af-body)}
+@media(min-width:997px){.af-reader>.af-tools,.af-manual-meta{padding-left:clamp(8px,2vw,36px);padding-right:clamp(8px,2vw,36px)}}
 .af-reader img[role=button],.af-slide img{cursor:zoom-in}
 .theme-doc-markdown .af-app-shot{max-width:420px;margin:20px auto 26px;text-align:center;break-inside:avoid}
 .af-app-shot p{margin:0}

@@ -15,7 +15,7 @@ AFitBot Smith 将导轨杠铃和双侧绳索集成在一台力量训练设备上
 - [一次划船训练示例](/docs/smith/workout)：从课程准备到训练复盘，了解一次完整的训练流程。
 - [个人、家庭与工作室](/docs/smith/scenarios)：了解个人训练进度管理、多人共用和教练跟进。
 
-## 按任务查找
+## 按场景查找
 
 - **安装设备**：[技术规格](/docs/smith/specs)、[安装环境与空间要求](/docs/smith/setup)、[安装验收](/docs/smith/acceptance)。
 - **准备训练**：[使用前检查](/docs/smith/precheck)、[控制屏操作](/docs/smith/controls)、[开始、暂停与结束训练](/docs/smith/session)。

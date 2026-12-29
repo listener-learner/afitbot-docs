@@ -6,7 +6,7 @@ title: "常见问题"
 
 ### 器械与阻力
 
-[杠铃下放时失去阻力](/docs/support/smith#bar) · [移动滑车时电机出绳](/docs/support/smith#cable) · [双屏重量显示差异](/docs/support/smith#weight) · [故障代码查询](/docs/support/errors)
+[控制屏无显示或未完成初始化](/docs/support/smith#startup) · [杠铃下放时失去阻力](/docs/support/smith#bar) · [移动滑车时电机出绳](/docs/support/smith#cable) · [双屏重量显示差异](/docs/support/smith#weight) · [故障代码查询](/docs/support/errors)
 
 ### 账号与 App
 
@@ -22,6 +22,6 @@ title: "常见问题"
 
 ## 联系支持前准备
 
-在控制屏的「设置 → 关于本机」中查看设备型号和固件版本。请记录故障发生的时间、训练动作和异常所在侧，并保留完整提示或故障代码。请勿为拍摄故障现象再次带载操作。
+在控制屏的「设置 → 关于本机」中查看「设备型号」和「系统版本」。若控制屏无显示，系统版本可填「无法查看」。请记录故障发生的时间、训练动作和异常所在侧，并保留完整提示或故障代码。请勿为拍摄故障现象再次带载操作。
 
 [查看报修模板](/docs/support/contact)　[查询保修与售后服务](/docs/support/service)

@@ -10,7 +10,9 @@ Read the [safety notes](/docs/smith/safety) and check the [installation requirem
 
 ## 2. First use
 
-After installation has been checked, review [Smith quick start](/docs/products/smith) and [which app to use](/docs/software).
+After the [installation checks](/docs/smith/acceptance), before every power-on make sure both mode-switch handles are securely hung on their carriages and both carriages are locked at the lowest position, then turn on the power switch on the back of the power box.
+
+Follow the control panel's pre-use prompts, tap confirm to start and wait until the panel shows that the machine is ready (see [first startup and setup](/docs/smith/start)). Then review [Smith quick start](/docs/products/smith) and [which app to use](/docs/software).
 
 ## 3. First session
 

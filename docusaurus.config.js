@@ -1,8 +1,15 @@
 // @ts-check
+import {mkdirSync} from 'node:fs';
+import path from 'node:path';
 import {themes as prismThemes} from 'prism-react-renderer';
 
 const GITHUB_USER = 'listener-learner';
 const REPO = 'afitbot-docs';
+
+// The dev server can start before the first PDF build.
+if (process.env.NODE_ENV === 'development') {
+  mkdirSync(path.join(__dirname, 'build/manuals'), {recursive: true});
+}
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {

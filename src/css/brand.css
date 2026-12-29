@@ -1,4 +1,4 @@
-/* AFitBot brand 1.0 | color roles; place data-af-theme on the local surface */
+/* AFitBot Official Brand 1.0 | Unified with afitbot.com dark/light design system */
 :root{
   --af-color-brand:#5151FC;
   --af-color-bright:#6E4CF5;
@@ -6,16 +6,19 @@
   --af-color-white:#FFFFFF;
   --af-color-ink:#19181F;
   --af-color-graphite:#25242C;
-  --af-color-secondary:#62616C;
+  --af-color-secondary:#585863;
   --af-color-mist:#F8F8FB;
   --af-color-night:#09090D;
   --af-color-coal:#14141A;
+  --af-color-footer:#101016;
   --af-color-pale:#C4C4D3;
+  --af-color-link:#4141DE;
   --af-color-linkDark:#A5A5FF;
-  --af-color-hover:#2F2FD4;
+  --af-color-hover:#3E3EE0;
   --af-color-pressed:#2525AE;
   --af-color-line:#DEDEE8;
-  --af-color-lineDark:#393942;
+  --af-color-cardBorder:#E2E2EF;
+  --af-color-lineDark:#2B2B36;
   --af-color-outline:#747480;
   --af-color-outlineDark:#898997;
   --af-color-green:#176140;
@@ -26,16 +29,23 @@
   --af-color-rose:#FF536B;
 }
 :root,[data-af-theme="light"]{
-  --af-canvas:var(--af-color-white);
-  --af-surface:var(--af-color-mist);
+  --af-canvas:var(--af-color-mist);
+  --af-surface:var(--af-color-white);
   --af-card:var(--af-color-white);
+  --af-card-subtle:#FAFAFF;
+  --af-card-border:var(--af-color-cardBorder);
   --af-overlay:var(--af-color-white);
   --af-text:var(--af-color-ink);
   --af-body:var(--af-color-secondary);
-  --af-link:var(--af-color-brand);
+  --af-link:var(--af-color-link);
   --af-divider:var(--af-color-line);
   --af-controlBorder:var(--af-color-outline);
-  --af-focus:var(--af-color-ink);
+  --af-focus:var(--af-color-brand);
+  --af-pill-bg:#EBEBFF;
+  --af-pill-text:#3434C2;
+  --af-caution-bg:var(--af-color-lilac);
+  --af-caution-text:#383885;
+  --af-table-head:#F5F5FC;
   --af-success:var(--af-color-green);
   --af-warning:var(--af-color-amber);
   --af-error:var(--af-color-red);
@@ -50,14 +60,21 @@
 [data-theme="dark"], [data-af-theme="dark"]{
   --af-canvas:var(--af-color-night);
   --af-surface:var(--af-color-coal);
-  --af-card:var(--af-color-ink);
+  --af-card:var(--af-color-coal);
+  --af-card-subtle:#191822;
+  --af-card-border:rgba(255,255,255,0.12);
   --af-overlay:var(--af-color-graphite);
   --af-text:var(--af-color-white);
   --af-body:var(--af-color-pale);
   --af-link:var(--af-color-linkDark);
   --af-divider:var(--af-color-lineDark);
   --af-controlBorder:var(--af-color-outlineDark);
-  --af-focus:var(--af-color-white);
+  --af-focus:var(--af-color-linkDark);
+  --af-pill-bg:rgba(81,81,252,0.18);
+  --af-pill-text:#C4C4FF;
+  --af-caution-bg:rgba(81,81,252,0.14);
+  --af-caution-text:#D8D8FF;
+  --af-table-head:#1B1B26;
   --af-success:var(--af-color-mint);
   --af-warning:var(--af-color-yellow);
   --af-error:var(--af-color-rose);

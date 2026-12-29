@@ -100,7 +100,7 @@ const config = {
       },
       navbar: {
         title: '帮助中心',
-        logo: {alt: 'AFitBot Logo', src: 'img/afitbot/logo/wordmark-color.png', srcDark: 'img/afitbot/logo/wordmark-white.png'},
+        logo: {alt: 'AFitBot Logo', src: 'img/afitbot/logo/wordmark-white.png', srcDark: 'img/afitbot/logo/wordmark-white.png'},
         items: [
           {to: '/docs/products/smith', label: 'Smith 使用指南', position: 'left', activeBaseRegex: '/docs/(products/smith|smith/)'},
           {to: '/docs/software', label: '软件指南', position: 'left', activeBaseRegex: '/docs/(software|products/vision)'},

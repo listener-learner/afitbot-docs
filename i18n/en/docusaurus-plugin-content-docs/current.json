@@ -5,9 +5,6 @@
   "sidebar.docs.category.Smith 使用指南": {
     "message": "Smith guide"
   },
-  "sidebar.docs.category.产品介绍": {
-    "message": "Meet Smith"
-  },
   "sidebar.docs.category.软件指南": {
     "message": "Software guides"
   },
@@ -23,17 +20,8 @@
   "sidebar.docs.category.法律与政策": {
     "message": "Legal and policies"
   },
-  "sidebar.docs.category.数字力量系统": {
-    "message": "Digital resistance"
-  },
-  "sidebar.docs.category.AI 训练指导": {
-    "message": "AI coaching"
-  },
   "sidebar.docs.category.安全须知": {
     "message": "Safety"
-  },
-  "sidebar.docs.category.硬件与技术规格": {
-    "message": "Hardware and specifications"
   },
   "sidebar.docs.category.安装指南": {
     "message": "Installation"

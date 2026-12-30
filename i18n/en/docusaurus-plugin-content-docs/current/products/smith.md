@@ -10,7 +10,7 @@ AFitBot Smith combines a guided bar and dual cables in one strength machine, wit
 
 ## Meet Smith {/* #parts */}
 
-![Smith with guided bar, dual cables and training display](/img/afitbot/home-scenes/smith-hero-v2.webp)
+![Smith with guided bar, dual cables and training display](/img/afitbot/home-scenes/smith-front.png)
 
 Use the training display to sign in, choose a class and watch demonstrations. Use the control panel to check resistance mode, weight and load status. Locate the bar, cables and attachments in the [parts guide](/docs/smith/parts). Ask your installer to point out the safety devices.
 

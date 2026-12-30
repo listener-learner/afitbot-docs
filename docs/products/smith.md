@@ -10,7 +10,7 @@ AFitBot Smith 将导轨杠铃和双侧绳索集成在一台力量训练设备上
 
 ## 认识 Smith {/* #parts */}
 
-![Smith 的导轨杠铃、双侧绳索与训练屏](/img/afitbot/home-scenes/smith-hero-v2.webp)
+![Smith 的导轨杠铃、双侧绳索与训练屏](/img/afitbot/home-scenes/smith-front.png)
 
 在 AI 训练屏上登录、选课和看示范，在控制屏上核对阻力模式、重量和加载状态。先对照[部件说明](/docs/smith/parts)找到杠铃、左右绳索和配件，向交付人员确认安全保护装置的位置。
 

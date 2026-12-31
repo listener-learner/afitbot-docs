@@ -41,6 +41,21 @@ Rest the bar securely first and end the current set. This usually happens when a
 3. <strong>Lower the carriages to the lowest position.</strong> Move [both carriages to the lowest position](/docs/smith/cable-use) and check that both pins are seated in their holes.
 4. <strong>Recalibrate the motors.</strong> Remove the load, rest the handles and confirm nobody is nearby. On the control panel home screen tap "Calibrate" and then "Confirm and calibrate". Stay clear of the handles and cables while the cables retract.
 
+<div className="af-app-steps af-smith-pair af-frame-3x2">
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![Calibrating. Keep clear of the handles and cables until calibration finishes.](/img/afitbot/smith/ui/control-calibrating-en.webp)
+
+<figcaption><strong>Calibrating.</strong> Keep clear of the handles and cables until calibration finishes.</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![Calibration complete. The panel confirms Standard mode and 5 kg total.](/img/afitbot/smith/ui/control-calibrated-en.webp)
+
+<figcaption><strong>Calibration complete.</strong> The panel confirms Standard mode and 5 kg total.</figcaption>
+</figure>
+</div>
+
 After calibration, to continue bar training, [switch back to the bar](/docs/smith/controls#to-bar) at the lowest position. If you cannot align safely, calibration fails or resistance is still abnormal, stop using the machine and [contact support](/docs/support/contact).
 
 ## Motor pays out cable when moving a carriage {/* #cable */}
@@ -53,7 +68,7 @@ If cable travel is insufficient or a connector hits the top of the frame, stop u
 
 In bar classes both screens show total weight for both sides. In cable classes the smart training display shows the weight for one side, while the control panel shows left and right weights separately. For example, at 10 kg per side the smart display shows 10 kg and the control panel shows 10 kg on each side. Compare readings from the same attachment and the same set.
 
-To adjust left and right separately, turn on "Single-side adjustment" when using the control panel alone; turn off "Adjust together" when using the smart training display in free training. [See weight adjustment examples](/docs/smith/adjust)
+To adjust left and right separately, turn on "Single-side" when using the control panel alone; choose "Adjust Separately" when using the smart training display in free training. [See weight adjustment examples](/docs/smith/adjust)
 
 ## Fault codes and service
 

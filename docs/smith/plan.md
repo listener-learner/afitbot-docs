@@ -10,4 +10,19 @@ title: "个性化训练计划"
 
 {/* 图 17-1：填写问卷与查看训练计划 */}
 
+<div className="af-app-steps af-smith-pair af-frame-3x5">
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-90">
+
+![AFitBot App：训练日安排，选好每周训练日和提醒时间后，点击「生成计划」。](/img/afitbot/smith/ui/app-weekly-days-zh.webp)
+
+<figcaption><strong>训练日安排。</strong>选好每周训练日和提醒时间后，点击「生成计划」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-68">
+
+![AFitBot App：计划详情，按周展开训练日，查看课程安排。](/img/afitbot/smith/ui/app-plan-preview-zh.webp)
+
+<figcaption><strong>计划详情。</strong>按周展开训练日，查看课程安排。</figcaption>
+</figure>
+</div>
+
 [AI 计划无法生成](/docs/support/app#plan)　[查看训练课程与动作库](/docs/smith/library)

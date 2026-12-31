@@ -14,6 +14,84 @@
 .af-app-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,272px),1fr));gap:22px 18px;margin:20px auto 28px;max-width:858px;align-items:start}
 .af-app-steps .af-app-shot{width:100%;min-width:0;margin:0 auto;text-align:left}
 .af-app-shot figcaption strong{color:var(--af-text)}
+/* Smith screenshots: crop only the inline view. The lightbox keeps the source image. */
+.theme-doc-markdown .af-smith-shot{max-width:560px;text-align:left}
+.theme-doc-markdown .af-smith-pair{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  max-width:616px;
+  gap:20px 22px;
+}
+.theme-doc-markdown .af-smith-pair:has(.af-smith-app){max-width:530px}
+.theme-doc-markdown .af-smith-dial-pair{max-width:760px}
+.theme-doc-markdown .af-smith-pair .af-smith-shot{max-width:none;margin:0}
+.theme-doc-markdown .af-smith-shot p{
+  aspect-ratio:var(--af-frame,5/8);
+  position:relative;
+  margin:0;
+  overflow:hidden;
+  border-radius:10px;
+  background:var(--af-card);
+}
+.theme-doc-markdown .af-smith-shot img{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  margin:0;
+  object-fit:cover;
+  object-position:50% var(--af-focus,50%);
+  border-radius:inherit;
+  box-sizing:border-box;
+}
+.theme-doc-markdown .af-smith-shot figcaption{line-height:1.65;text-wrap:pretty}
+/* Manual diagrams and pre-cropped panels: keep the entire photograph and its labels visible. */
+.theme-doc-markdown .af-smith-plate{max-width:660px}
+.theme-doc-markdown .af-smith-plate p{aspect-ratio:auto;background:white}
+.theme-doc-markdown .af-smith-plate img{position:static;height:auto;object-fit:contain}
+.theme-doc-markdown .af-smith-plate.af-smith-detail{max-width:560px}
+.theme-doc-markdown .af-smith-plate figcaption{font-size:14px}
+.af-frame-10x7{--af-frame:10/7}
+.af-frame-12x7{--af-frame:12/7}
+.af-frame-16x10{--af-frame:16/10}
+.af-frame-16x5{--af-frame:16/5}
+.af-frame-1x1{--af-frame:1/1}
+.af-frame-2x1{--af-frame:2/1}
+.af-frame-3x2{--af-frame:3/2}
+.af-frame-3x4{--af-frame:3/4}
+.af-frame-3x5{--af-frame:3/5}
+.af-frame-4x1{--af-frame:4/1}
+.af-frame-4x5{--af-frame:4/5}
+.af-frame-5x2{--af-frame:5/2}
+.af-frame-5x3{--af-frame:5/3}
+.af-frame-5x4{--af-frame:5/4}
+.af-frame-5x8{--af-frame:5/8}
+.af-frame-6x5{--af-frame:6/5}
+.af-frame-75x128{--af-frame:75/128}
+.af-frame-7x10{--af-frame:7/10}
+.af-frame-8x11{--af-frame:8/11}
+.af-frame-9x4{--af-frame:9/4}
+.af-focus-0{--af-focus:0%}
+.af-focus-11{--af-focus:11%}
+.af-focus-30{--af-focus:30%}
+.af-focus-35{--af-focus:35%}
+.af-focus-43{--af-focus:43%}
+.af-focus-46{--af-focus:46%}
+.af-focus-51{--af-focus:51%}
+.af-focus-52{--af-focus:52%}
+.af-focus-58{--af-focus:58%}
+.af-focus-66{--af-focus:66%}
+.af-focus-68{--af-focus:68%}
+.af-focus-72{--af-focus:72%}
+.af-focus-77{--af-focus:77%}
+.af-focus-81{--af-focus:81%}
+.af-focus-90{--af-focus:90%}
+.af-focus-92{--af-focus:92%}
+.af-focus-100{--af-focus:100%}
+@media screen and (max-width:540px){
+  .theme-doc-markdown .af-smith-pair{grid-template-columns:1fr;gap:18px}
+  .theme-doc-markdown .af-smith-pair .af-smith-shot{max-width:340px;margin-inline:auto}
+}
 .af-lightbox{background:var(--af-card);color:var(--af-text);border:none;border-radius:14px;width:min(96vw,1280px);max-height:96dvh;text-align:center}
 .af-lightbox::backdrop{background:rgba(9,9,13,.85)}
 body:has(.af-lightbox[open]){overflow:hidden}

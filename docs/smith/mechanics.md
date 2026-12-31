@@ -28,6 +28,4 @@ title: "杠铃与绳索系统"
 | 滑车高度调节范围 | 约 170 cm |
 | 绳索最大出绳长度 | 160 cm |
 
-{/* 图 30-1：杠铃停车位与滑车高度调节范围 */}
-
 [杠铃训练](/docs/smith/bar-use)　[绳索训练](/docs/smith/cable-use)　[切换杠铃与绳索](/docs/smith/controls#器械切换)

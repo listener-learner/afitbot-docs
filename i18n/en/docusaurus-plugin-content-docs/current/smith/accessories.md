@@ -2,6 +2,21 @@
 title: "Included and optional accessories"
 ---
 
-Check included and separately ordered items against the order and packing list. Examples include a bench, V handle, wide grip, low bar, rope, ankle strap and strap handles. Not every package includes all items.
+Check optional items against your order. Each pair contains two pieces.
 
-Verify model, quantity, connection type and rated limits. Do not fit an attachment of uncertain compatibility.
+<figure className="af-app-shot af-smith-shot af-smith-plate">
+
+![Accessories 01–07. The strap handles and ankle straps come in pairs. The adjustable bench is shown below the other accessories.](/img/afitbot/smith/guide/figure-32-1-en.webp)
+
+<figcaption><strong>Accessories 01–07.</strong> The strap handles and ankle straps come in pairs. The adjustable bench is shown below the other accessories.</figcaption>
+</figure>
+
+| No. | Accessory | Quantity |
+| --- | --- | --- |
+| 01 | Double-ended rope | 1 |
+| 02 | Strap handles | 1 pair |
+| 03 | Wide-grip handle | 1 |
+| 04 | Low row bar | 1 |
+| 05 | V-shaped neutral-grip handle | 1 |
+| 06 | Ankle straps | 1 pair |
+| 07 | Adjustable bench | 1 |

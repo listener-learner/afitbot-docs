@@ -2,18 +2,22 @@
 title: "Core systems"
 ---
 
-In a cable row, the display shows the exercise, the motors supply resistance and the user pulls the handles. Motor output and camera observations describe different parts of the movement.
+In a cable row, the carriages set the outlet heights, the power box supplies the load and the training display shows the exercise. The control panel displays the weight and rep count. Motor data and camera tracking describe different aspects of the same movement.
 
 ## Five systems working together
 
 | System | Role in a workout |
 | --- | --- |
-| Training hardware | Rails guide the bar. Separate cables and handles allow pushes and pulls in different directions. |
-| Dual motors | Deliver resistance according to the selected load and mode without weight plates. |
-| AI training display | Shows workouts and feedback and includes two cameras, microphones and audio. |
-| AFitBot Vision | Preinstalled software for plans, demonstrations, cues and reports. |
-| Electronic safeguards | Cover load transitions, accidental release and emergency stopping. Consult the safety manual for the conditions that apply. |
+| Training hardware | The bar travels on rails. Each carriage adjusts the cable outlet height. The mode-switch handles transfer resistance between bar and cables. |
+| Digital resistance | Two motors in the power box provide up to 50 kg per side, 100 kg combined. |
+| Displays and controls | The panel controls the equipment, weight and mode. The training display has cameras, microphones and audio for classes, tracking and voice commands. |
+| AFitBot Vision | The preinstalled software provides plans, demonstrations, movement tracking, feedback and reports. |
+| Safeguards | Mechanical safety stops limit bar descent. The e-stop button on the bar stops the motors. Voice load reduction and accidental release protection serve separate purposes. |
 
 ## Which screen do I use?
 
-The built-in 7-inch screen controls the machine. The 27-inch AI training display shows sessions and feedback. AI coaching combines the display, Vision and equipment; it is not a separate app to install. See [parts and accessories](/docs/smith/parts).
+Use the **7-inch control panel** on its own after startup without signing in. Use the panel to restore operation after an emergency stop.
+
+Use the **27-inch training display** to select a course, watch demonstrations and review feedback. When paired, use it to switch equipment and adjust weight. The control panel mirrors the settings.
+
+[Parts](/docs/smith/parts) · [Control options](/docs/smith/terminals) · [Safeguards](/docs/smith/load-safety)

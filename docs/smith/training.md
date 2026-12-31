@@ -4,7 +4,12 @@ title: "综合力量训练系统"
 
 针对同一训练部位，Smith 可通过不同器械提供不同的动作路径。以胸部训练为例，杠铃卧推沿导轨完成推举，双侧绳索夹胸则由双臂向身体中线合拢。两种动作都能训练胸部，但发力方向和活动范围有所不同。
 
-{/* 图 04-1：同一部位的两种练法 */}
+<figure className="af-app-shot af-smith-shot af-smith-plate">
+
+![杠铃卧推与双侧绳索夹胸。左图为沿导轨推举的杠铃卧推，右图为双臂向身体中线合拢的绳索夹胸。](/img/afitbot/smith/guide/figure-04-1.webp)
+
+<figcaption><strong>杠铃卧推与双侧绳索夹胸。</strong>左图为沿导轨推举的杠铃卧推，右图为双臂向身体中线合拢的绳索夹胸。</figcaption>
+</figure>
 
 ## 四类训练方式
 
@@ -22,3 +27,18 @@ title: "综合力量训练系统"
 **[选课训练](/docs/smith/library)**：按部位、时长、难度和器械筛选课程，或从 [AI 训练计划](/docs/smith/plan)进入当日课程，跟随示范、组次和休息提示完成训练。
 
 **[自由训练](/docs/smith/session)**：自行编排动作、组数和休息时间，按每组需要设置重量与阻力模式。可通过智能训练屏训练，也可[单独使用控制屏](/docs/smith/controls)。
+
+<div className="af-app-steps af-smith-pair af-frame-3x4">
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-0">
+
+![智能训练屏：筛选课程，按训练部位、难度和时长缩小范围。](/img/afitbot/smith/ui/vision-filter-courses-zh.webp)
+
+<figcaption><strong>筛选课程。</strong>按训练部位、难度和时长缩小范围。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-0">
+
+![智能训练屏：课程详情，查看训练部位、所需器械和课程时长。](/img/afitbot/smith/ui/vision-strength-course-zh.webp)
+
+<figcaption><strong>课程详情。</strong>查看训练部位、所需器械和课程时长。</figcaption>
+</figure>
+</div>

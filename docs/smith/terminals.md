@@ -10,6 +10,21 @@ Smith 配备控制屏和智能训练屏。控制屏可独立控制器械；两�
 
 <strong>双屏连接。</strong> 控制屏顶部显示「Android 已连接」时，控制屏同步显示当前器械、重量、阻力模式和次数。使用电子防护按钮停机后，恢复操作仍在控制屏上完成。
 
+<div className="af-app-steps af-smith-pair af-frame-75x128">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：独立训练，首页可选器械、重量和阻力模式。](/img/afitbot/smith/ui/control-bar-home-zh.webp)
+
+<figcaption><strong>独立训练。</strong>首页可选器械、重量和阻力模式。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：双屏连接，顶部显示「Android 已连接」，下方显示本组次数与杠铃总重量。](/img/afitbot/smith/ui/control-linked-bar-zh.webp)
+
+<figcaption><strong>双屏连接。</strong>顶部显示「Android 已连接」，下方显示本组次数与杠铃总重量。</figcaption>
+</figure>
+</div>
+
 [控制屏操作](/docs/smith/controls)　[紧急停止与复位](/docs/smith/emergency)
 
 ## 智能训练屏

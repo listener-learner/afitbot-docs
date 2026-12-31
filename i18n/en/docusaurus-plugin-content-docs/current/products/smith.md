@@ -6,13 +6,13 @@ AFitBot Smith combines a guided bar and dual cables in one strength machine, wit
 
 [Installation](/docs/smith/setup) · [Safety](/docs/smith/safety) · [Controls](/docs/smith/controls) · [AI coaching](/docs/smith/coaching) · [Care](/docs/smith/cleaning) · [Troubleshooting](/docs/support/smith) · [Specifications](/docs/smith/specs)
 
-> Before your first workout, complete the [installation checks](/docs/smith/acceptance) and make sure you know how to [stop in an emergency](/docs/smith/emergency). If unsure, ask your installer first.
+> Before your first workout, complete the [installation checks](/docs/smith/acceptance) and make sure you know how to [stop in an emergency](/docs/smith/emergency). If unsure, check with your supplier first.
 
 ## Meet Smith {/* #parts */}
 
 ![Smith with guided bar, dual cables and training display](/img/afitbot/home-scenes/smith-front.png)
 
-Use the training display to sign in, choose a class and watch demonstrations. Use the control panel to check resistance mode, weight and load status. Locate the bar, cables and attachments in the [parts guide](/docs/smith/parts). Ask your installer to point out the safety devices.
+Use the training display to sign in, choose a class and watch demonstrations. Use the control panel to check resistance mode, weight and load status. Locate the bar, cables and attachments in the [parts guide](/docs/smith/parts). Ask your supplier to point out the safety devices.
 
 Learn more:
 
@@ -25,9 +25,9 @@ Learn more:
 
 ## Power on and prepare {/* #power */}
 
-Complete the [pre-use checks](/docs/smith/precheck). For first startup, follow [first startup and setup](/docs/smith/start) and wait for initialization. If the screen stays blank or a fault persists, [troubleshoot](/docs/support/smith) before continuing.
+Complete the [pre-use checks](/docs/smith/precheck). Before each power-on, secure the handles on their matching carriages and lock both carriages at the lowest position. For first startup, follow [first startup and setup](/docs/smith/start) and wait for initialization. If the screen stays blank or a fault persists, [troubleshoot](/docs/support/smith) before continuing.
 
-## Find a topic by task
+## Find a topic by scenario
 
 - **Install the machine**: [specifications](/docs/smith/specs), [installation site and space](/docs/smith/setup), [installation checks](/docs/smith/acceptance).
 - **Get ready to train**: [pre-use checks](/docs/smith/precheck), [control panel operation](/docs/smith/controls), [starting, pausing and ending a workout](/docs/smith/session).

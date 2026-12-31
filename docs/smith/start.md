@@ -8,8 +8,6 @@ title: "首次开机与初始化"
 
 确认两侧模式切换把手已稳固挂在对应滑车上，左右滑车均已锁定在最低位置，再打开力量箱背面的电源开关。电机与控制屏同时启动，默认训练器械为绳索。
 
-{/* 图 39-1：力量箱背面的电源开关 */}
-
 ### 查看“使用前准备”
 
 控制屏每次开机均会显示「使用前准备」窗口。请先解除负载，将左右受力绳分别放回对应滑车，放稳把手，并确认绳索和把手周围无人。若误关窗口，可点击控制屏首页的「校准」重新打开。
@@ -19,6 +17,21 @@ title: "首次开机与初始化"
 点击「确认并开始」后，电机开始初始化，绳索可能自动收回。请远离把手和绳索，直至控制屏显示「设备已就绪」。初始化完成后，设备处于标准模式，左右各 2.5 kg，双侧合计 5 kg。
 
 {/* 图 39-2：从「使用前准备」到「设备已就绪」 */}
+
+<div className="af-app-steps af-smith-pair af-frame-7x10">
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：使用前准备，逐项检查后，点击「确认并开始」。](/img/afitbot/smith/ui/control-safe-setup-zh.webp)
+
+<figcaption><strong>使用前准备。</strong>逐项检查后，点击「确认并开始」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：设备已就绪，初始化完成后，屏幕顶部显示就绪提示。](/img/afitbot/smith/ui/control-ready-zh.webp)
+
+<figcaption><strong>设备已就绪。</strong>初始化完成后，屏幕顶部显示就绪提示。</figcaption>
+</figure>
+</div>
 
 ### 首次使用智能训练屏：登录账号并连接器械 {/* #连接智能训练屏 */}
 

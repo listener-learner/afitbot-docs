@@ -8,6 +8,21 @@ Smith 按账号记录训练内容。个人可持续跟踪训练进度；家庭�
 
 登录个人账号后，可查看历次训练的动作、重量、组数和实际完成次数，了解同一动作在不同阶段的表现。
 
+<div className="af-app-steps af-smith-pair af-frame-8x11">
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-0">
+
+![智能训练屏：训练日历，在「记录」中按月查看训练日期。](/img/afitbot/smith/ui/vision-calendar-month-zh.webp)
+
+<figcaption><strong>训练日历。</strong>在「记录」中按月查看训练日期。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-0">
+
+![智能训练屏：当天记录，选择日期后，可查看当天完成的课程。](/img/afitbot/smith/ui/vision-calendar-day-zh.webp)
+
+<figcaption><strong>当天记录。</strong>选择日期后，可查看当天完成的课程。</figcaption>
+</figure>
+</div>
+
 <strong>AI 进退阶。</strong> 训练结束后，AI 根据各组完成次数和动作质量提出重量调整建议。训练者可以查看建议，并选择是否将建议重量一键应用到下一次训练。
 
 [查看训练报告与个人进度](/docs/smith/progress)　[查看训练记录与 AI 进退阶建议](/docs/smith/next-plan)

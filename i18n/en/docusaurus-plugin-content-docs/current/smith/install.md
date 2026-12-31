@@ -2,6 +2,10 @@
 title: "Machine installation"
 ---
 
-Confirm installer responsibility, handling, anchoring and site requirements with the supplier. Installers need the model-specific assembly drawing, fastener list and torque specifications.
+Use the installation drawing supplied with your model. Follow its assembly sequence, fastening method, hardware specifications and torque values.
 
-This is not an assembly procedure. Do not assemble, anchor or energize the unit without the official installation instructions.
+**Before assembly**, verify [site and power requirements](/docs/smith/setup) and [check the contents](/docs/smith/unpack). Report missing or damaged parts before proceeding.
+
+**During assembly**, keep the power disconnected. Assemble and level the frame, route the cables and fit the displays as shown. Do not open the power box, alter structural parts or change cable routing.
+
+**After assembly**, check the connections, frame anchoring and grounding. Complete the [installation checks](/docs/smith/acceptance) in order.

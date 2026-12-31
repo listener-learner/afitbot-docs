@@ -10,8 +10,6 @@ title: "紧急停止与复位"
 
 按下按钮后，继续握稳杠铃或绳索配件。控制屏显示「触发紧急停止按钮」时，请确认左右两侧电机均已停止。
 
-{/* 图 27-1：电子防护按钮的位置 */}
-
 ## 恢复训练
 
 ### 点击“恢复”
@@ -22,6 +20,19 @@ title: "紧急停止与复位"
 
 远离把手与绳索，在控制屏上点击「确认恢复」。已完成开机初始化的设备将恢复至标准模式，双侧合计 5 kg，已完成的次数予以保留。请重新设置重量后再继续训练。
 
-{/* 图 27-2：紧急停止后的复位 */}
+<div className="af-app-steps af-smith-pair">
+<figure className="af-app-shot af-smith-shot af-smith-plate af-smith-control">
+
+![恢复。确认危险已解除，且把手和绳索周围无人后，点击「恢复」。](/img/afitbot/smith/guide/control-recover-1-zh.webp)
+
+<figcaption><strong>恢复。</strong>确认危险已解除，且把手和绳索周围无人后，点击「恢复」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-plate af-smith-control">
+
+![确认恢复。远离把手和绳索，再点击「确认恢复」。](/img/afitbot/smith/guide/control-recover-2-zh.webp)
+
+<figcaption><strong>确认恢复。</strong>远离把手和绳索，再点击「确认恢复」。</figcaption>
+</figure>
+</div>
 
 若尚未完成[开机准备](/docs/smith/start)，请先完成初始化。若控制屏显示「急停未执行」或「恢复失败」，请停止使用，记录提示信息并[联系技术支持](/docs/support/contact)。

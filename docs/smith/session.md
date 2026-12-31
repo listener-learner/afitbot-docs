@@ -12,6 +12,21 @@ title: "开始、暂停与结束训练"
 
 单独使用控制屏进行自由训练时，点击「完成本组·下一组」，新一组从 0 开始计次，训练时长继续累计。点击组号两侧的箭头可查看已完成的组次。点击「返回第 N 组继续」，待组号下方显示「进行中」后再继续训练。
 
+<div className="af-app-steps af-smith-pair af-frame-75x128">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：查看历史组，组号下方显示「记录」，点击「返回第2组继续」回到当前组。](/img/afitbot/smith/ui/control-history-zh.webp)
+
+<figcaption><strong>查看历史组。</strong>组号下方显示「记录」，点击「返回第2组继续」回到当前组。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：暂停训练，点击绿色三角键继续训练，或点击红色方块进入结束确认。](/img/afitbot/smith/ui/control-paused-zh.webp)
+
+<figcaption><strong>暂停训练。</strong>点击绿色三角键继续训练，或点击红色方块进入结束确认。</figcaption>
+</figure>
+</div>
+
 | 控制屏操作 | 操作结果 |
 | --- | --- |
 | 暂停键 | 暂停计时和计次，保留当前阻力。点击绿色三角键可继续训练 |
@@ -19,6 +34,21 @@ title: "开始、暂停与结束训练"
 | 左下角返回 → 退出训练 | 直接返回首页，不显示训练结果页面，保留当前阻力 |
 
 {/* 图 46-1：暂停后继续、结束或退出 */}
+
+<div className="af-app-steps af-smith-pair af-frame-1x1">
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：结束训练，确认后进入训练结果页。](/img/afitbot/smith/ui/control-finish-zh.webp)
+
+<figcaption><strong>结束训练。</strong>确认后进入训练结果页。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：退出训练，确认后直接返回首页，不显示本次结果。](/img/afitbot/smith/ui/control-exit-zh.webp)
+
+<figcaption><strong>退出训练。</strong>确认后直接返回首页，不显示本次结果。</figcaption>
+</figure>
+</div>
 
 控制屏的课程休息页面提供「延长20秒」和「跳过休息」选项。更换器械或配件、调节高度或切换阻力模式前，请先结束当前组。
 

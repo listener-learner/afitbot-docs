@@ -41,6 +41,21 @@ title: "常见问题与故障排查"
 3. <strong>将滑车降至最低位置。</strong>分别将[左右滑车移至最低档位](/docs/smith/cable-use#调整滑车高度)，确认两侧栓塞均已卡入孔位。
 4. <strong>重新校准电机。</strong>解除负载，放稳把手，确认周围无人。在控制屏首页依次点击「校准」和「确认并校准」。收绳期间，请远离把手和绳索。
 
+<div className="af-app-steps af-smith-pair af-frame-3x2">
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：正在校准，远离把手和绳索，等待校准结束。](/img/afitbot/smith/ui/control-calibrating-zh.webp)
+
+<figcaption><strong>正在校准。</strong>远离把手和绳索，等待校准结束。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：校准完成，屏幕提示已恢复标准模式，双侧合计 5 kg。](/img/afitbot/smith/ui/control-calibrated-zh.webp)
+
+<figcaption><strong>校准完成。</strong>屏幕提示已恢复标准模式，双侧合计 5 kg。</figcaption>
+</figure>
+</div>
+
 校准完成后，如需继续杠铃训练，请在最低位置[重新切换至杠铃](/docs/smith/controls#to-bar)。如无法安全对齐、校准失败或阻力仍有异常，请停止使用并[联系技术支持](/docs/support/contact)。
 
 ## 移动滑车时电机出绳 {/* #cable */}

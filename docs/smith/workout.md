@@ -19,7 +19,12 @@ title: "完整训练案例：绳索划船"
 
 <strong>组间休息。</strong>前两组结束后，可在组间休息页面调整下一组的重量和阻力模式。本例中，三组均采用标准模式，每侧 10 kg。
 
-{/* 图 23-1：组间休息：调整下一组重量与阻力模式 */}
+<figure className="af-app-shot af-smith-shot af-smith-plate af-smith-detail af-smith-vision">
+
+![绳索划船组间休息示例。倒计时还剩 35 秒，下方动作卡显示第 3 组、标准模式、10.0 kg 和目标 12 次。](/img/afitbot/smith/guide/figure-23-1-zh.webp)
+
+<figcaption><strong>组间休息示例。</strong>在倒计时下方的动作卡中，点击「模式」或「重量」可调整下一组的设置。</figcaption>
+</figure>
 
 第 3 组结束后，控制握把平稳回位。如课程还有其他动作或拉伸，请按提示继续。课程结束后，查看训练记录。离开前，确认杠铃已挂稳、两侧滑车等高且栓塞均已卡入孔位，模式切换把手稳固挂在对应滑车上。
 

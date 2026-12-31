@@ -17,7 +17,20 @@ title: "阻力模式切换"
 - **课程训练**：在组间休息页面打开阻力模式列表，选择下一组使用的模式。例如，下一组需要加强回程控制时，可选择「离心」。
 - **自由训练**：在训练页面点击当前阻力模式，选择所需模式，再设置本组重量。
 
-{/* 图 44-1：两块屏幕的阻力模式入口 */}
+<div className="af-app-steps af-smith-pair af-frame-9x4">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：点击训练页右上角的模式名称，展开五种阻力模式。](/img/afitbot/smith/ui/control-cable-modes-zh.webp)
+
+<figcaption><strong>控制屏。</strong>点击训练页右上角的模式名称，展开五种阻力模式。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-vision">
+
+![智能训练屏。在自由训练页的「阻力模式」中选择「离心」。](/img/afitbot/smith/guide/vision-eccentric-zh.webp)
+
+<figcaption><strong>智能训练屏。</strong>在自由训练页的「阻力模式」中选择「离心」。</figcaption>
+</figure>
+</div>
 
 ## 通过语音切换
 

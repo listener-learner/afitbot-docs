@@ -6,6 +6,21 @@ title: "控制屏操作"
 
 {/* 图 40-1：控制屏独立训练入口 */}
 
+<div className="af-app-steps af-smith-pair af-frame-75x128">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：欢迎页，点击下方的「跳过，开始使用」。](/img/afitbot/smith/ui/control-welcome-zh.webp)
+
+<figcaption><strong>欢迎页。</strong>点击下方的「跳过，开始使用」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：独立训练首页，上方选择器械，中间调节重量，下方选择阻力模式。](/img/afitbot/smith/ui/control-home-zh.webp)
+
+<figcaption><strong>独立训练首页。</strong>上方选择器械，中间调节重量，下方选择阻力模式。</figcaption>
+</figure>
+</div>
+
 ### 高度与位置调节
 
 根据动作示范确认起始位置。仅在确认设备已安全卸载后，按随附说明调节高度和位置；无法确认锁定状态时不要加载。
@@ -18,7 +33,27 @@ title: "控制屏操作"
 
 先将杠铃回挂或将绳索配件平稳放回。待控制屏显示**标准模式、双侧合计 5 kg**后再操作。正常切换时，须在最低转挂位置对齐杠铃与两侧滑车。器械运动或承受训练负荷时，请勿转挂。
 
-{/* 图 40-2：最低转挂位置与两侧挂接点 */}
+<div className="af-app-steps af-smith-pair af-frame-4x5">
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：切换至杠铃，查看目标器械和转挂重量，按下方步骤操作。](/img/afitbot/smith/ui/control-switch-bar-zh.webp)
+
+<figcaption><strong>切换至杠铃。</strong>查看目标器械和转挂重量，按下方步骤操作。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control">
+
+![控制屏：切换至绳索，两侧把手按要求挂稳后，再点击「已完成」。](/img/afitbot/smith/ui/control-switch-cable-zh.webp)
+
+<figcaption><strong>切换至绳索。</strong>两侧把手按要求挂稳后，再点击「已完成」。</figcaption>
+</figure>
+</div>
+
+<figure className="af-app-shot af-smith-shot af-smith-plate">
+
+![最低转挂位置示意。两侧滑车在最低位置与杠铃对齐。右图分别展示把手挂在滑车和杠铃上的位置。](/img/afitbot/smith/guide/figure-40-2-zh.webp)
+
+<figcaption><strong>最低转挂位置示意。</strong>两侧滑车在最低位置与杠铃对齐。右图分别展示把手挂在滑车和杠铃上的位置。</figcaption>
+</figure>
 
 #### **绳索切换至杠铃** {/* #to-bar */}
 
@@ -53,8 +88,36 @@ title: "控制屏操作"
 
 在「调节」页面可设置颜色、白光色温、亮度和速度。彩虹灯效自动变色，常亮灯效无需调速。开启「休眠关灯」后，灯带在设备休眠时熄灭，屏幕唤醒后恢复原有设置。
 
-{/* 图 40-3：灯光设置与立柱灯带 */}
+<div className="af-app-steps af-smith-pair af-frame-75x128">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：灯效，选择灯效并设置「运动联动」。](/img/afitbot/smith/ui/control-lighting-zh.webp)
+
+<figcaption><strong>灯效。</strong>选择灯效并设置「运动联动」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-0">
+
+![控制屏：调节，在「颜色」和「白光」之间切换，调整亮度和速度。](/img/afitbot/smith/ui/control-light-color-zh.webp)
+
+<figcaption><strong>调节。</strong>在「颜色」和「白光」之间切换，调整亮度和速度。</figcaption>
+</figure>
+</div>
 
 ### 连接与更新
 
 结束训练并放稳把手，确认控制屏已连接 [2.4 GHz Wi-Fi](/docs/smith/power)。进入「设置 → 系统更新 → 检查更新」，如有新版本，点击「立即更新」。更新期间请保持供电和网络连接。重启后，重新完成开机初始化。　[查看更新失败的处理方法](/docs/support/smith#update)
+
+<div className="af-app-steps af-smith-pair af-frame-6x5">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-100">
+
+![控制屏：系统更新，查看当前版本，点击「检查更新」。](/img/afitbot/smith/ui/control-check-update-zh.webp)
+
+<figcaption><strong>系统更新。</strong>查看当前版本，点击「检查更新」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-100">
+
+![控制屏：发现新版本，核对版本信息后点击「立即更新」。](/img/afitbot/smith/ui/control-update-available-zh.webp)
+
+<figcaption><strong>发现新版本。</strong>核对版本信息后点击「立即更新」。</figcaption>
+</figure>
+</div>

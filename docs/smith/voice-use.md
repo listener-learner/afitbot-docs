@@ -19,9 +19,29 @@ title: "语音操作"
 
 单独使用控制屏时，在「设置」中开启「AI语音」。如两块屏幕已连接，请先在智能训练屏上断开蓝牙连接。说出「你好小智」或点击控制屏右下角的 AI 图标即可唤醒。
 
-青色光圈缓慢闪烁时可说出指令，黄色表示正在处理，青色快速闪烁表示正在播报。若约 10 秒内未发出指令，控制屏将返回待机状态。
+<div className="af-app-steps af-smith-pair af-frame-5x2">
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-51">
 
-{/* 图 45-1：语音助手的三种状态 */}
+![控制屏：开启语音，在控制屏「设置」中打开「AI语音」。](/img/afitbot/smith/ui/control-settings-zh.webp)
+
+<figcaption><strong>开启语音。</strong>在控制屏「设置」中打开「AI语音」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-control af-focus-100">
+
+![控制屏：手动唤醒，点击首页右下角的 AI 图标。](/img/afitbot/smith/ui/control-bar-home-zh.webp)
+
+<figcaption><strong>手动唤醒。</strong>点击首页右下角的 AI 图标。</figcaption>
+</figure>
+</div>
+
+青色光圈缓慢闪烁时，请说出一条指令。光圈变为黄色，表示语音助手正在处理指令；青色快速闪烁时，表示正在播报。若约 10 秒内未发出指令，控制屏将返回待机状态。
+
+<figure className="af-app-shot af-smith-shot af-smith-plate af-smith-control">
+
+![聆听中：青色慢闪；说话中：青色快闪；加载中：黄色光圈。](/img/afitbot/smith/guide/voice-states-zh.webp)
+
+<figcaption><strong>语音助手的三种状态。</strong>下方色条表示光圈在 3 秒内的明暗变化。</figcaption>
+</figure>
 
 常用指令包括「现在设定多少公斤」「左侧增加 1 公斤」和「完成本组」。说出「切到杠铃」后，仍须按提示[手动转挂把手](/docs/smith/controls#器械切换)。待两侧挂接稳固且「已完成」按钮可用时，再次唤醒并说出「换好了」。
 

@@ -14,3 +14,18 @@ Smith 支持通过杠铃、绳索和自重动作训练不同部位。改变动�
 | 核心 | 腹部及躯干稳定肌群 | 自重平板支撑、侧平板支撑 |
 
 同一动作通常涉及多个肌群，表中按主要训练部位归类。可在[训练课程与动作库](/docs/smith/library)中按部位查找课程及动作示范。
+
+<div className="af-app-steps af-smith-pair af-frame-5x8">
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-0">
+
+![智能训练屏：筛选动作，先选身体部位，再按目标肌群查找。](/img/afitbot/smith/ui/vision-filter-muscles-zh.webp)
+
+<figcaption><strong>筛选动作。</strong>先选身体部位，再按目标肌群查找。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-100">
+
+![智能训练屏：动作详情，以钻石俯卧撑为例，图中标出了参与训练的肌群。](/img/afitbot/smith/ui/vision-muscle-map-zh.webp)
+
+<figcaption><strong>动作详情。</strong>以钻石俯卧撑为例，图中标出了参与训练的肌群。</figcaption>
+</figure>
+</div>

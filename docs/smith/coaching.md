@@ -18,9 +18,39 @@ title: "智能训练"
 
 {/* 图 15-1：从 AI 推荐课程到个人日程 */}
 
+<div className="af-app-steps af-smith-pair af-frame-5x8">
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-0">
+
+![AFitBot App：AI 教练，在 App 中选择「课程推荐」，说明训练需求。](/img/afitbot/smith/ui/app-coach-zh.webp)
+
+<figcaption><strong>AI 教练。</strong>在 App 中选择「课程推荐」，说明训练需求。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-100">
+
+![AFitBot App：课程详情，确认课程内容后，点击底部的「加入日程」。](/img/afitbot/smith/ui/app-course-detail-zh.webp)
+
+<figcaption><strong>课程详情。</strong>确认课程内容后，点击底部的「加入日程」。</figcaption>
+</figure>
+</div>
+
 <strong>专属训练计划。</strong> 如需安排每周训练，请在 App 的「AI 计划」中填写问卷。系统根据您的训练目标、训练经验和可用时间生成[个性化训练计划](/docs/smith/plan)。
 
 开始前先核对当天的动作、组次和所需器械，再看示范。动作库包含 600+ 个动作内容，**不代表每个动作都支持实时识别**。
+
+<div className="af-app-steps af-smith-pair af-frame-3x2">
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-92">
+
+![AFitBot App：App 首页，在「训练日历」中选中日期，查看当天的课程。](/img/afitbot/smith/ui/app-calendar-zh.webp)
+
+<figcaption><strong>App 首页。</strong>在「训练日历」中选中日期，查看当天的课程。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-vision af-focus-0">
+
+![智能训练屏：在「今日安排」中查看当天的课程列表。](/img/afitbot/smith/ui/vision-today-zh.webp)
+
+<figcaption><strong>智能训练屏。</strong>在「今日安排」中查看当天的课程列表。</figcaption>
+</figure>
+</div>
 
 ## 训练中
 

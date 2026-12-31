@@ -2,6 +2,10 @@
 title: "Scheduled maintenance"
 ---
 
-Use the official schedule. Record the date, serial number, component, result, person responsible and next inspection date. Intervals can differ by part.
+Follow the maintenance intervals supplied with your machine. On shared equipment, keep inspection records by machine ID so recurring problems are easy to find.
 
-If wear or a fault is found, take the unit out of service and contact service staff rather than waiting for the next inspection.
+- Check attachment holes, clips, cables and outlets for cracks, wear or deformation.
+- Inspect carriage pins, bar hooks, rack positions, safety stops and bench locks.
+- Look for damage or crushing on the power cord. Keep the power box and connectors dry.
+
+Record the date, machine ID, part and side, issue, action taken and inspector. If anything fails to lock, makes an unusual noise or develops an electrical fault, stop use and request service immediately.

@@ -15,3 +15,11 @@ Smith 支持标准、向心、离心、水阻和弹簧五种阻力模式。各�
 请在当前组结束、器械停稳后切换模式。双屏连接时，在智能训练屏上选择阻力模式。独立使用控制屏时，点击首页的模式卡片，或点击训练页面右上角的模式名称，从列表中选择。　[查看如何通过屏幕或语音切换阻力模式](/docs/smith/switch-mode)
 
 {/* 图 11-1：阻力模式选择 */}
+
+
+<figure className="af-app-shot af-smith-shot af-smith-control af-frame-9x4 af-focus-0">
+
+![控制屏：展开右上角的模式列表，高亮项为当前选中的「标准」模式。](/img/afitbot/smith/ui/control-bar-modes-zh.webp)
+
+<figcaption><strong>控制屏。</strong>展开右上角的模式列表，高亮项为当前选中的「标准」模式。</figcaption>
+</figure>

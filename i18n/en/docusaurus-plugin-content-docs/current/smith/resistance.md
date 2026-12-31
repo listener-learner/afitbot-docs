@@ -2,7 +2,7 @@
 title: "Five resistance modes"
 ---
 
-> Chapter outline · Follow the official instructions for your model for procedures and limits.
+The mode controls how the motors apply resistance as you pull and return. Two sets with the same weight can feel different in different modes.
 
 ## Reading the load
 
@@ -22,4 +22,11 @@ These are operating principles. The bar and cables may offer different modes. Ch
 
 ## Mode selection
 
-Supported exercises, ranges and limits depend on the version. If resistance differs from the display, stop use and contact support.
+With the machine at rest, tap a mode on the home screen or open the mode list at the top right of the workout screen. Check the highlighted option before starting. See [changing resistance modes](/docs/smith/switch-mode).
+
+<figure className="af-app-shot af-smith-shot af-smith-control af-frame-9x4 af-focus-0">
+
+![Control panel. Tap the current mode at the top right. STD is highlighted here.](/img/afitbot/smith/ui/control-bar-modes-en.webp)
+
+<figcaption><strong>Control panel.</strong> Tap the current mode at the top right. STD is highlighted here.</figcaption>
+</figure>

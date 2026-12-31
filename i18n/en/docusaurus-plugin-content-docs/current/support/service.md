@@ -4,8 +4,12 @@ title: "Warranty and service"
 
 ## Check coverage
 
-Have your region, purchase date, model and proof of purchase ready. Consult the local purchase terms for duration, parts and on-site service.
+Keep your proof of purchase and service documents. Refer to the purchase agreement and local service policy for coverage, duration and service options. Ask the seller or supplier about on-site service, providing your model and region.
 
 ## Repairs and parts
 
-[Contact support](/docs/support/contact) to confirm compatibility and repair arrangements before shipping equipment.
+1. Photograph the entire message and note the time, affected side and exercise.
+2. Find the device model and system version in Settings → About device on the control panel.
+3. Send the proof of purchase, photo and [issue description](/docs/support/contact) to the service team.
+
+For motor, power box, cable routing, structural or safety circuit faults, stop use and leave the machine as it is for professional service. After repairs, repeat the [installation checks](/docs/smith/acceptance).

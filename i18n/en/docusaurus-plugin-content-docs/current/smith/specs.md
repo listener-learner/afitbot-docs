@@ -2,22 +2,42 @@
 title: "Specifications"
 ---
 
-System features are listed separately from model-dependent values. Website figures do not establish installation clearance, structural capacity or training limits.
-
 ## System configuration
 
-| Item | Description |
+| Item | Specification |
 | --- | --- |
-| Equipment | Guided bar and dual cables |
-| Resistance | Left and right motors |
-| Displays | 7-inch panel and 27-inch AI training display |
-| Cameras | Separate cameras for identity and movement |
-| Wireless | Wi-Fi and Bluetooth; functions vary by version |
+| Product | AFitBot Smith |
+| Machine model | — |
+| Net weight | — |
+| Overall dimensions | — |
+| Rated supply and power | See the machine rating plate |
+| Frame, bar and bench load ratings | — |
+| Maximum training resistance | 50 kg per side, 100 kg combined |
+| Displays | 7-inch control panel and 27-inch training display |
+| Control panel compatibility | AFitBot SM102 (PCB_V2) |
+| Control panel firmware | 2.9.7 |
 
-## Verify for your model
+## Motor specifications {/* #motor */}
 
-| Item | Reference and limitations |
+| Item | Specification |
 | --- | --- |
-| Dimensions | Website estimate: 1.6 × 1.3 × 2.2 m (W × D × H), around 2.08 m² for the unit only. Use the supplied installation drawing. |
-| Resistance | Website reference: up to 50 kg per side for direct pull over a fixed pulley, with 0.5 kg steps. Check bar and cable ranges separately. |
-| Site and power | Check unit weight, floor capacity, clearance, rated supply and grounding against the supplied documents and rating plate. |
+| Model | ST126-230L050KG |
+| Rated voltage | 310 V DC |
+| Rated load | 50 kg |
+| Rated load current | 2.5 A max. |
+| No-load current | 1.0 A max. |
+| Rated load speed | 450 rpm ±5% |
+| No-load speed | 550 rpm ±5% |
+| Operating conditions | −10 to +60 °C, 25% to 80% RH |
+| Storage conditions | −15 to +65 °C, 10% to 90% RH |
+
+## Controller specifications
+
+| Item | Specification |
+| --- | --- |
+| Model | AT00020EHEXVG5-001 |
+| AC input | 170–276 V AC, 50 Hz |
+| Auxiliary supply output | 12 V DC, 1.5 A max. |
+| IPM drive module | 15 A |
+| Internal communication | UART, CH-UR |
+| Protection | Overvoltage, undervoltage, hardware overcurrent, overload, motor faults, overheating and hardware self-test |

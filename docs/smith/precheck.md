@@ -9,6 +9,11 @@ title: "使用前检查"
 3. **绳索与配件**：配件已回位，绳索及绑带无破损，弹簧锁扣完全闭合，滑车栓塞已卡入对应孔位。
 4. **模式切换把手**：左右两侧把手均已完全挂入对应滑车，且左右滑车均已锁定在最低位置。
 
-{/* 图 25-1：开机前的模式切换把手 */}
+<figure className="af-app-shot af-smith-shot af-smith-plate">
+
+![正面示意图中，左右滑车和杠铃均位于最低位置。放大图标出模式切换把手在滑车上的挂接点。](/img/afitbot/smith/guide/figure-25-1-zh.webp)
+
+<figcaption><strong>开机前检查示意。</strong>确认左右滑车都已锁定在最低位置，两个模式切换把手分别挂稳在同侧滑车上。</figcaption>
+</figure>
 
 开机后，根据控制屏「[使用前准备](/docs/smith/start)」窗口的提示完成初始化。若控制屏仍显示故障提示，请停止使用并[查询相应的错误代码](/docs/support/errors)。

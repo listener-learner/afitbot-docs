@@ -12,11 +12,41 @@ title: "App 使用问题"
 
 打开 AFitBot App 中的「AI 计划」，检查问卷中的训练目标、训练经验、每周训练次数和单次训练时长是否已填写完整。
 
+<div className="af-app-steps af-smith-pair af-frame-5x8">
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-11">
+
+![AFitBot App：训练目标，检查是否已选择本次训练目标。](/img/afitbot/smith/ui/app-goal-zh.webp)
+
+<figcaption><strong>训练目标。</strong>检查是否已选择本次训练目标。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-11">
+
+![AFitBot App：单次时长，核对每次可用于训练的时间。](/img/afitbot/smith/ui/app-duration-zh.webp)
+
+<figcaption><strong>单次时长。</strong>核对每次可用于训练的时间。</figcaption>
+</figure>
+</div>
+
 请在[填写并提交问卷](/docs/smith/plan)后生成计划。如只需安排一节课，可通过 AI 教练选课并将课程加入日程。
 
 ## 人脸录入失败 {/* #face */}
 
 进入「我的 → 人脸识别」，授权 App 使用摄像头。正面朝向镜头，避免逆光和面部遮挡。采集完成后保存人脸信息。如暂时无法完成人脸录入，可[使用 App 登录智能训练屏](/docs/software/vision/login)。
+
+<div className="af-app-steps af-smith-pair af-frame-5x8">
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-0">
+
+![AFitBot App：人脸识别，点击「录入人脸」。](/img/afitbot/smith/ui/app-face-entry-zh.webp)
+
+<figcaption><strong>人脸识别。</strong>点击「录入人脸」。</figcaption>
+</figure>
+<figure className="af-app-shot af-smith-shot af-smith-app af-focus-77">
+
+![AFitBot App：录入指引，点击「现在开始」，按画面提示完成采集。](/img/afitbot/smith/ui/app-face-guide-zh.webp)
+
+<figcaption><strong>录入指引。</strong>点击「现在开始」，按画面提示完成采集。</figcaption>
+</figure>
+</div>
 
 ## 导出或删除数据 {/* #data */}
 
